@@ -1,0 +1,9 @@
+# Runtime dependencies for the desktop assistant and its embedded HTTPS proxy.
+numpy
+opencv-python
+Pillow
+rapidocr-onnxruntime
+pycryptodome
+cryptography
+msgpack
+mitmproxy==11.0.2

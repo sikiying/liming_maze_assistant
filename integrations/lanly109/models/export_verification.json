@@ -1,0 +1,21 @@
+{
+  "dev_sha256": "31dcc83046f79c7314ea8de38d7dccf50fa2265cd64fb224fcaf88d69cf19e7b",
+  "dev_rows": 1000,
+  "runtime": "CPUExecutionProvider",
+  "max_win_logit_error": 1.6689300537109375e-05,
+  "max_seconds_error": 0.000186920166015625,
+  "opset": 17,
+  "unit_extension": {
+    "original_unit_count": 314,
+    "unit_count": 322,
+    "original_panel_rows": 1000,
+    "original_onnx_outputs_equal": true,
+    "expanded_inputs_tested": 141,
+    "new_units_only_teams": 56,
+    "max_abs_error_vs_pytorch": {
+      "policy": 2.0503997802734375e-05,
+      "win_logit": 1.4781951904296875e-05,
+      "seconds": 8.0108642578125e-05
+    }
+  }
+}

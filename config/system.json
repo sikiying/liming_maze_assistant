@@ -1,0 +1,25 @@
+{
+  "monitor": {
+    "team_decision_source": "native",
+    "auto_login_enabled": false,
+    "serial": "",
+    "connect_address": "",
+    "lanly_endpoint": "",
+    "lanly_use_gpu": false,
+    "interval_ms": 700,
+    "use_ocr": true,
+    "screenshot_method": "自动（MuMu IPC优先）",
+    "auto_action_wait_seconds": 1.0,
+    "team_preclear_click_interval_seconds": 0.15,
+    "auto_no_change_retry_seconds": 3.0,
+    "team_scroll_first_drag_distance": 24,
+    "team_scroll_row_drag_distance": 44,
+    "team_scroll_top_swipe_count": 5,
+    "team_scroll_entry_top_swipe_count": 5,
+    "team_scroll_bottom_top_swipe_count": 5,
+    "battle_failure_retry_limit": 10,
+    "battle_failure_allow_reteam": false,
+    "auto_global_static_frames_before_action": 2,
+    "auto_state_confirm_frames": 2
+  }
+}

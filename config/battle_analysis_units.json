@@ -1,0 +1,2008 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "database": "jp10065700.db",
+    "tables": [
+      "unit_data",
+      "unit_talent",
+      "unit_role_data",
+      "unit_role_type",
+      "unit_rarity"
+    ],
+    "playableSelection": "unit_rarity IDs in [100000, 200000), plus configured role_weights.db_unit_id; excludes summon, clone and story NPC IDs.",
+    "fields": {
+      "unitId": "Exact full unit_data.unit_id; variants are never collapsed.",
+      "name": "config/role_weights.json name, then priwiki_character_names.json names, then unit_data.unit_name.",
+      "attribute": "unit_talent.talent_id via the main assistant ATTR_DB_MAP; fallback to role_weights.attr.",
+      "attackType": "unit_data.atk_type: 1=physical, 2=magic; all other or missing values=unknown. No guesses from role or name.",
+      "profession": "unit_role_data.unit_role_id via unit_role_type; fallback to role_weights.profession; missing=unknown."
+    },
+    "attributeMap": {
+      "1": "火",
+      "2": "水",
+      "3": "风",
+      "4": "光",
+      "5": "暗"
+    },
+    "attackTypeMap": {
+      "1": "physical",
+      "2": "magic"
+    },
+    "professionMap": {
+      "1": "输出",
+      "2": "破防",
+      "3": "增益",
+      "4": "弱体",
+      "5": "充能",
+      "6": "治疗",
+      "7": "坦克",
+      "8": "干扰"
+    },
+    "supplementalSources": [
+      {
+        "database": "jp10066500.db",
+        "unitIds": [
+          136001,
+          136201,
+          137401
+        ],
+        "tables": [
+          "unit_data",
+          "unit_talent",
+          "unit_role_data",
+          "unit_rarity"
+        ],
+        "reason": "Exact public metadata for newly configured playable units absent from the original snapshot."
+      },
+      {
+        "database": "priconne_cn_202611301950.db",
+        "region": "cn",
+        "unitIds": [136401],
+        "tables": ["unit_data", "labyrinth_npc_unit_data", "unit_talent", "unit_role_data", "unit_role_type"],
+        "reason": "New CN Labyrinth NPC available from 2026-11-30 11:00."
+      },
+      {
+        "database": "priconne_cn_202612111851.db",
+        "region": "cn",
+        "unitIds": [136301],
+        "tables": ["unit_data", "labyrinth_npc_unit_data", "unit_talent", "unit_role_data", "unit_role_type"],
+        "reason": "New CN Labyrinth NPC available from 2026-12-14 11:00."
+      },
+      {
+        "database": "priconne_cn_202612311604.db",
+        "region": "cn",
+        "unitIds": [137601, 136501],
+        "tables": ["unit_data", "labyrinth_npc_unit_data", "unit_talent", "unit_role_data", "unit_role_type"],
+        "reason": "CN Labyrinth NPCs available from 2026-12-30 09:00 (137601) and 2027-01-02 18:00 (136501)."
+      }
+    ]
+  },
+  "units": {
+    "100101": {
+      "name": "日和莉",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "100201": {
+      "name": "优衣",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "治疗"
+    },
+    "100301": {
+      "name": "怜",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "100401": {
+      "name": "未奏希",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "100501": {
+      "name": "茉莉",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "100601": {
+      "name": "茜里",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "弱体"
+    },
+    "100701": {
+      "name": "宫子",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "100801": {
+      "name": "雪",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "干扰"
+    },
+    "100901": {
+      "name": "杏奈",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "输出"
+    },
+    "101001": {
+      "name": "真步",
+      "attribute": "火",
+      "attackType": "magic",
+      "profession": "充能"
+    },
+    "101101": {
+      "name": "璃乃",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "101201": {
+      "name": "初音",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "破防"
+    },
+    "101301": {
+      "name": "七七香",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "破防"
+    },
+    "101401": {
+      "name": "香澄",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "弱体"
+    },
+    "101501": {
+      "name": "美里",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "治疗"
+    },
+    "101601": {
+      "name": "铃奈",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "101701": {
+      "name": "香织",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "101801": {
+      "name": "伊绪",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "干扰"
+    },
+    "102001": {
+      "name": "美美",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "102101": {
+      "name": "胡桃",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "102201": {
+      "name": "依里",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "输出"
+    },
+    "102301": {
+      "name": "绫音",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "102501": {
+      "name": "铃莓",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "弱体"
+    },
+    "102601": {
+      "name": "铃",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "治疗"
+    },
+    "102701": {
+      "name": "惠理子",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "102801": {
+      "name": "咲恋",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "102901": {
+      "name": "望",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "103001": {
+      "name": "妮侬",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "103101": {
+      "name": "忍",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "103201": {
+      "name": "秋乃",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "103301": {
+      "name": "真阳",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "103401": {
+      "name": "由加莉",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "治疗"
+    },
+    "103601": {
+      "name": "镜华",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "输出"
+    },
+    "103701": {
+      "name": "智",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "103801": {
+      "name": "栞",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "104001": {
+      "name": "碧",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "104201": {
+      "name": "千歌",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "治疗"
+    },
+    "104301": {
+      "name": "真琴",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "104401": {
+      "name": "伊莉亚",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "输出"
+    },
+    "104501": {
+      "name": "空花",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "104601": {
+      "name": "珠希",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "104701": {
+      "name": "纯",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "104801": {
+      "name": "美冬",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "104901": {
+      "name": "静流",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "105001": {
+      "name": "美咲",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "干扰"
+    },
+    "105101": {
+      "name": "深月",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "105201": {
+      "name": "莉玛",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "105301": {
+      "name": "莫妮卡",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "105401": {
+      "name": "纺希",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "105501": {
+      "name": "步美",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "105601": {
+      "name": "流夏",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "105701": {
+      "name": "姬塔",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "105801": {
+      "name": "佩可莉姆",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "105901": {
+      "name": "可可萝",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "治疗"
+    },
+    "106001": {
+      "name": "凯露",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "弱体"
+    },
+    "106101": {
+      "name": "矛依未",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "106301": {
+      "name": "亚里莎",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "106401": {
+      "name": "雪菲",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "106501": {
+      "name": "嘉夜",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "106601": {
+      "name": "祈梨",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "106701": {
+      "name": "帆稀",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "弱体"
+    },
+    "106801": {
+      "name": "菈比莉斯塔",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "106901": {
+      "name": "霸瞳皇帝",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "107001": {
+      "name": "似似花",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "107101": {
+      "name": "克莉丝提娜",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "107501": {
+      "name": "佩可莉姆（夏日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "107601": {
+      "name": "可可萝（夏日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "治疗"
+    },
+    "107701": {
+      "name": "铃莓（夏日）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "107801": {
+      "name": "凯露（夏日）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "破防"
+    },
+    "107901": {
+      "name": "珠希（夏日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "108001": {
+      "name": "美冬（夏日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "108101": {
+      "name": "忍（万圣节）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "108201": {
+      "name": "宫子（万圣节）",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "108301": {
+      "name": "美咲（万圣节）",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "108401": {
+      "name": "千歌（圣诞节）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "108501": {
+      "name": "胡桃（圣诞节）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "108601": {
+      "name": "绫音（圣诞节）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "108701": {
+      "name": "日和莉（新年）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "108801": {
+      "name": "优衣（新年）",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "治疗"
+    },
+    "108901": {
+      "name": "怜（新年）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "109001": {
+      "name": "惠理子（情人节）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "109101": {
+      "name": "静流（情人节）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "治疗"
+    },
+    "109201": {
+      "name": "安",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "充能"
+    },
+    "109301": {
+      "name": "露",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "输出"
+    },
+    "109401": {
+      "name": "古蕾雅",
+      "attribute": "火",
+      "attackType": "magic",
+      "profession": "输出"
+    },
+    "109501": {
+      "name": "空花（大江户）",
+      "attribute": "火",
+      "attackType": "magic",
+      "profession": "坦克"
+    },
+    "109601": {
+      "name": "妮侬（大江户）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "109701": {
+      "name": "雷姆",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "109801": {
+      "name": "拉姆",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "干扰"
+    },
+    "109901": {
+      "name": "爱蜜莉雅",
+      "attribute": "火",
+      "attackType": "magic",
+      "profession": "治疗"
+    },
+    "110001": {
+      "name": "铃奈（夏日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "110101": {
+      "name": "伊绪（夏日）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "治疗"
+    },
+    "110301": {
+      "name": "咲恋（夏日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "110401": {
+      "name": "真琴（夏日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "110501": {
+      "name": "香织（夏日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "110601": {
+      "name": "真步（夏日）",
+      "attribute": "火",
+      "attackType": "magic",
+      "profession": "破防"
+    },
+    "110701": {
+      "name": "碧（插班生）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "110801": {
+      "name": "克罗依",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "110901": {
+      "name": "千爱瑠",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "111001": {
+      "name": "优妮",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "111101": {
+      "name": "镜华（万圣节）",
+      "attribute": "火",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "111201": {
+      "name": "未奏希（万圣节）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "111301": {
+      "name": "美美（万圣节）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "111401": {
+      "name": "露娜",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "充能"
+    },
+    "111501": {
+      "name": "克莉丝提娜（圣诞节）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "111601": {
+      "name": "望（圣诞节）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "111701": {
+      "name": "伊莉亚（圣诞节）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "输出"
+    },
+    "111801": {
+      "name": "佩可莉姆（新年）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "111901": {
+      "name": "可可萝（新年）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "112001": {
+      "name": "凯露（新年）",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "输出"
+    },
+    "112101": {
+      "name": "铃莓（新年）",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "治疗"
+    },
+    "112201": {
+      "name": "香澄（魔法少女）",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "干扰"
+    },
+    "112301": {
+      "name": "栞（魔法少女）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "112401": {
+      "name": "卯月（偶像大师）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "112501": {
+      "name": "凛（偶像大师）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "112601": {
+      "name": "未央（偶像大师）",
+      "attribute": "火",
+      "attackType": "magic",
+      "profession": "输出"
+    },
+    "112701": {
+      "name": "铃（游骑兵）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "112801": {
+      "name": "真阳（游骑兵）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "112901": {
+      "name": "璃乃（仙境）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "113001": {
+      "name": "步美（仙境）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "113101": {
+      "name": "流夏（夏日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "113201": {
+      "name": "杏奈（夏日）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "弱体"
+    },
+    "113301": {
+      "name": "七七香（夏日）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "弱体"
+    },
+    "113401": {
+      "name": "初音（夏日）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "输出"
+    },
+    "113501": {
+      "name": "美里（夏日）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "治疗"
+    },
+    "113601": {
+      "name": "纯（夏日）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "113701": {
+      "name": "茜里（天使）",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "输出"
+    },
+    "113801": {
+      "name": "依里（天使）",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "坦克"
+    },
+    "113901": {
+      "name": "纺希（万圣节）",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "114001": {
+      "name": "怜（万圣节）",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "114101": {
+      "name": "茉莉（万圣节）",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "114201": {
+      "name": "莫妮卡（魔法少女）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "114301": {
+      "name": "智（魔法少女）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "114401": {
+      "name": "秋乃（圣诞节）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "114501": {
+      "name": "咲恋（圣诞节）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "114601": {
+      "name": "由加莉（圣诞节）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "114701": {
+      "name": "矛依未（新年）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "115001": {
+      "name": "似似花（新年）",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "115501": {
+      "name": "可可萝（礼服）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "115601": {
+      "name": "优衣（礼服）",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "治疗"
+    },
+    "115701": {
+      "name": "香澄（夏日）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "弱体"
+    },
+    "115801": {
+      "name": "莉玛（灰姑娘）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "115901": {
+      "name": "真琴（灰姑娘）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "116001": {
+      "name": "真步（灰姑娘）",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "充能"
+    },
+    "116201": {
+      "name": "克罗依（圣学祭）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "116301": {
+      "name": "千爱瑠（圣学祭）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "116401": {
+      "name": "优妮（圣学祭）",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "充能"
+    },
+    "116501": {
+      "name": "祈梨（时间旅行）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "116601": {
+      "name": "嘉夜（时间旅行）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "116701": {
+      "name": "碧（工作服）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "116801": {
+      "name": "珠希（工作服）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "116901": {
+      "name": "美冬（工作服）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "117001": {
+      "name": "惠理子（夏日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "117101": {
+      "name": "静流（夏日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "117201": {
+      "name": "望（夏日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "117301": {
+      "name": "千歌（夏日）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "治疗"
+    },
+    "117401": {
+      "name": "纺希（夏日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "117501": {
+      "name": "深月（大江户）",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "117601": {
+      "name": "雪（大江户）",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "充能"
+    },
+    "117701": {
+      "name": "香织（万圣节）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "117801": {
+      "name": "妮侬（万圣节）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "117901": {
+      "name": "铃奈（万圣节）",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "118001": {
+      "name": "克蕾琪塔",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "118101": {
+      "name": "兰法",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "弱体"
+    },
+    "118201": {
+      "name": "美空",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "破防"
+    },
+    "118501": {
+      "name": "花凛",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "充能"
+    },
+    "118601": {
+      "name": "涅比亚",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "干扰"
+    },
+    "119001": {
+      "name": "伊绪（黑暗）",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "干扰"
+    },
+    "119101": {
+      "name": "空花（黑暗）",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "坦克"
+    },
+    "119201": {
+      "name": "真阳（圣诞节）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "119301": {
+      "name": "璃乃（圣诞节）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "119901": {
+      "name": "宫子（圣诞节）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "120001": {
+      "name": "静流（黑暗）",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "120701": {
+      "name": "雪菲（新年）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "120801": {
+      "name": "流夏（新年）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "120901": {
+      "name": "伊莉亚（新年）",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "输出"
+    },
+    "121001": {
+      "name": "佩可莉姆（超负荷）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "121101": {
+      "name": "凯露（超负荷）",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "干扰"
+    },
+    "121201": {
+      "name": "菈比莉斯塔（超负荷）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "121301": {
+      "name": "胡桃（舞台）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "121401": {
+      "name": "美咲（舞台）",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "121501": {
+      "name": "步美（怪盗）",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "121601": {
+      "name": "祈梨（怪盗）",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "121901": {
+      "name": "杏奈（海盗）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "破防"
+    },
+    "122001": {
+      "name": "忍（海盗）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "122101": {
+      "name": "碧（露营）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "122201": {
+      "name": "由加莉（露营）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "122301": {
+      "name": "斑比",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "弱体"
+    },
+    "122401": {
+      "name": "日和莉（夏日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "122501": {
+      "name": "怜（夏日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "122601": {
+      "name": "优衣（夏日）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "治疗"
+    },
+    "122701": {
+      "name": "镜华（夏日）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "破防"
+    },
+    "122801": {
+      "name": "未奏希（夏日）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "122901": {
+      "name": "美美（夏日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "123001": {
+      "name": "爱梅斯",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "治疗"
+    },
+    "123101": {
+      "name": "真步（探索者）",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "123201": {
+      "name": "绫音（探索者）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "123301": {
+      "name": "涅亚",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "123501": {
+      "name": "铃（万圣节）",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "123601": {
+      "name": "智（万圣节）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "123701": {
+      "name": "七七香（万圣节）",
+      "attribute": "火",
+      "attackType": "magic",
+      "profession": "干扰"
+    },
+    "123801": {
+      "name": "克莉丝提娜（狂野）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "123901": {
+      "name": "茉莉（狂野）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "124001": {
+      "name": "茜里（圣诞节）",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "124101": {
+      "name": "依里（圣诞节）",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "充能"
+    },
+    "124201": {
+      "name": "纯（圣诞节）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "124501": {
+      "name": "帆稀（新年）",
+      "attribute": "火",
+      "attackType": "magic",
+      "profession": "破防"
+    },
+    "124601": {
+      "name": "美里（新年）",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "治疗"
+    },
+    "124701": {
+      "name": "深月（新年）",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "124801": {
+      "name": "望（解放者）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "124901": {
+      "name": "嘉夜（解放者）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "125001": {
+      "name": "矛依未（解放者）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "125101": {
+      "name": "珠希（咖啡厅）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "125201": {
+      "name": "莫妮卡（咖啡厅）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "125301": {
+      "name": "可可萝（游骑兵）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "125401": {
+      "name": "栞（游骑兵）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "125501": {
+      "name": "姬塔（术士）",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "125601": {
+      "name": "毗伽菈",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "125701": {
+      "name": "花凛（炼金术师）",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "治疗"
+    },
+    "125801": {
+      "name": "莉莉（堕天使）",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "126001": {
+      "name": "可璃亚（堕天使）",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "126101": {
+      "name": "普雷西娅（堕天使）",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "126201": {
+      "name": "伊莉亚（礼服）",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "充能"
+    },
+    "126301": {
+      "name": "雪（礼服）",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "126401": {
+      "name": "克萝茜",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "126501": {
+      "name": "莱拉耶尔",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "126601": {
+      "name": "似似花（夏日）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "充能"
+    },
+    "126701": {
+      "name": "秋乃（夏日）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "126801": {
+      "name": "由加莉（夏日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "126901": {
+      "name": "兰法（夏日）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "充能"
+    },
+    "127001": {
+      "name": "空花（夏日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "127101": {
+      "name": "忍（夏日）",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "127201": {
+      "name": "凯露（插班生）",
+      "attribute": "火",
+      "attackType": "magic",
+      "profession": "充能"
+    },
+    "127301": {
+      "name": "铃奈（插班生）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "127501": {
+      "name": "咲恋（沙漠）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "127601": {
+      "name": "流夏（沙漠）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "127701": {
+      "name": "琳德",
+      "attribute": "火",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "127801": {
+      "name": "维尔姆",
+      "attribute": "火",
+      "attackType": "magic",
+      "profession": "弱体"
+    },
+    "127901": {
+      "name": "佩可莉姆（圣诞节）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "坦克"
+    },
+    "128001": {
+      "name": "克蕾琪塔（圣诞节）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "128301": {
+      "name": "祈梨（新年）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "128401": {
+      "name": "初音（新年）",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "破防"
+    },
+    "128501": {
+      "name": "香澄（新年）",
+      "attribute": "火",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "128701": {
+      "name": "日和莉（星幽）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "128801": {
+      "name": "怜（星幽）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "干扰"
+    },
+    "128901": {
+      "name": "优衣（星幽）",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "129001": {
+      "name": "厄莉丝",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "治疗"
+    },
+    "129301": {
+      "name": "优妮（冬日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "129401": {
+      "name": "克罗依（冬日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "129501": {
+      "name": "千爱瑠（冬日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "129601": {
+      "name": "银莲",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "129701": {
+      "name": "涅妃＝涅菈",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "129801": {
+      "name": "真琴（教官）",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "129901": {
+      "name": "惠理子（教官）",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "130001": {
+      "name": "大和",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "130101": {
+      "name": "若菜",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "130201": {
+      "name": "吹雪",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "130701": {
+      "name": "镜华（春日）",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "输出"
+    },
+    "130801": {
+      "name": "铃莓（春日）",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "弱体"
+    },
+    "130901": {
+      "name": "库露露",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "坦克"
+    },
+    "131001": {
+      "name": "真步（梦想乐园）",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "131101": {
+      "name": "涅亚（夏日）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "131201": {
+      "name": "美空（夏日）",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "破防"
+    },
+    "131601": {
+      "name": "莉莉（夏日）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "131701": {
+      "name": "爱梅斯（夏日）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "充能"
+    },
+    "131801": {
+      "name": "帆稀（夏日）",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "破防"
+    },
+    "131901": {
+      "name": "爱蜜莉雅（夏日）",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "干扰"
+    },
+    "132001": {
+      "name": "艾姬多娜（夏日）",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "破防"
+    },
+    "132101": {
+      "name": "雷姆（夏日）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "132201": {
+      "name": "望（炼金术师）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "132301": {
+      "name": "露易丝玛莉",
+      "attribute": "火",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "132401": {
+      "name": "彩羽",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "132501": {
+      "name": "苑",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "弱体"
+    },
+    "132801": {
+      "name": "莱拉耶尔（圣诞节）",
+      "attribute": "火",
+      "attackType": "magic",
+      "profession": "破防"
+    },
+    "132901": {
+      "name": "伊绪（圣诞节）",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "弱体"
+    },
+    "133001": {
+      "name": "格蕾丝",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "133101": {
+      "name": "紫罗兰",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "133201": {
+      "name": "莫妮卡（新年）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "133501": {
+      "name": "咲恋（新年）",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "输出"
+    },
+    "133601": {
+      "name": "美杜莎",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "133701": {
+      "name": "菈比莉斯塔（始源）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "输出"
+    },
+    "133801": {
+      "name": "似似花（始源）",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "充能"
+    },
+    "133901": {
+      "name": "克莉丝提娜（始源）",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "134001": {
+      "name": "菲欧",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "治疗"
+    },
+    "134301": {
+      "name": "兰法（礼服）",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "破防"
+    },
+    "134401": {
+      "name": "千歌（礼服）",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "134501": {
+      "name": "克萝茜（飞行）",
+      "attribute": "火",
+      "attackType": "magic",
+      "profession": "充能"
+    },
+    "134601": {
+      "name": "碧（机师）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "134701": {
+      "name": "凤凰",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "治疗"
+    },
+    "134801": {
+      "name": "纺希（吉奧·矶汉拿）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "134901": {
+      "name": "华音",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "135001": {
+      "name": "厄莉丝（夏日）",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "135101": {
+      "name": "雪菲（夏日）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "135201": {
+      "name": "普雷西娅（夏日）",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "135301": {
+      "name": "可璃亚（夏日）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "135401": {
+      "name": "银莲（夏日）",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "充能"
+    },
+    "135501": {
+      "name": "艾拉",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "135601": {
+      "name": "诗夏",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "135701": {
+      "name": "日和莉（沙漠）",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "135801": {
+      "name": "雪野",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "破防"
+    },
+    "135901": {
+      "name": "刹鬼",
+      "attribute": "暗",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "136001": {
+      "name": "阿拉克涅",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "充能"
+    },
+    "136201": {
+      "name": "娜娜",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "136301": {
+      "name": "美空（圣诞节）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "136401": {
+      "name": "优衣（圣诞节）",
+      "attribute": "火",
+      "attackType": "magic",
+      "profession": "坦克"
+    },
+    "136501": {
+      "name": "静流（新年）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "137101": {
+      "name": "妮侬（夏日）",
+      "attribute": "水",
+      "attackType": "magic",
+      "profession": "干扰"
+    },
+    "137401": {
+      "name": "香澄（修女）",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "破防"
+    },
+    "137601": {
+      "name": "可可萝（向导幼君）",
+      "attribute": "风",
+      "attackType": "magic",
+      "profession": "增益"
+    },
+    "180101": {
+      "name": "日和莉（公主）",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "弱体"
+    },
+    "180201": {
+      "name": "优衣（公主）",
+      "attribute": "光",
+      "attackType": "magic",
+      "profession": "输出"
+    },
+    "180301": {
+      "name": "怜（公主）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "180401": {
+      "name": "佩可莉姆（公主）",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "180501": {
+      "name": "可可萝（公主）",
+      "attribute": "风",
+      "attackType": "physical",
+      "profession": "治疗"
+    },
+    "180601": {
+      "name": "凯露（公主）",
+      "attribute": "暗",
+      "attackType": "magic",
+      "profession": "破防"
+    },
+    "180701": {
+      "name": "初音&栞",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "输出"
+    },
+    "180801": {
+      "name": "未奏希&美美&镜华",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "破防"
+    },
+    "180901": {
+      "name": "秋乃&咲恋",
+      "attribute": "火",
+      "attackType": "physical",
+      "profession": "增益"
+    },
+    "181001": {
+      "name": "安&古蕾雅",
+      "attribute": "火",
+      "attackType": "magic",
+      "profession": "输出"
+    },
+    "181101": {
+      "name": "静流&璃乃",
+      "attribute": "光",
+      "attackType": "physical",
+      "profession": "坦克"
+    },
+    "181201": {
+      "name": "雪菲（公主）",
+      "attribute": "水",
+      "attackType": "physical",
+      "profession": "破防"
+    }
+  }
+}

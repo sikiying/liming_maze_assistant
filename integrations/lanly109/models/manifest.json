@@ -1,0 +1,9 @@
+{
+    "format": "labyrinth_single_onnx_v2",
+    "files": {
+        "critic.onnx": "21968191ec3a962b1bc78a368137100ef0a2aac51101b82496eb72676554e329",
+        "export_verification.json": "cdd79209737449507243d590f66ae919ec85ee5ee49ce39eef642923cd8bd929",
+        "metadata.json": "67e8175e554ab68d442185b1dd66a955ff9d92c2cfb2bd80915517e2f780d7fe",
+        "transformer.onnx": "dae63602d704e6af211316b94b5092acf17fef1caf76ab7fe75888b40322bcde"
+    }
+}

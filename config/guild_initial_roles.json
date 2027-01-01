@@ -1,0 +1,115 @@
+{
+  "guild_initial_profiles": [
+    {
+      "id": "guild_1",
+      "guild_id": 1,
+      "name": "美食殿堂",
+      "enabled": true,
+      "roles": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "guild_2",
+      "guild_id": 2,
+      "name": "破晓之星",
+      "enabled": true,
+      "roles": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "guild_3",
+      "guild_id": 3,
+      "name": "咲恋救济院",
+      "enabled": true,
+      "roles": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "guild_4",
+      "guild_id": 4,
+      "name": "王宫骑士团",
+      "enabled": true,
+      "roles": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "guild_5",
+      "guild_id": 5,
+      "name": "拉比林斯",
+      "enabled": true,
+      "roles": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "guild_6",
+      "guild_id": 6,
+      "name": "慈乐之音",
+      "enabled": true,
+      "roles": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "guild_7",
+      "guild_id": 7,
+      "name": "恶魔伪王国军",
+      "enabled": true,
+      "roles": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "guild_8",
+      "guild_id": 8,
+      "name": "伊丽莎白牧场",
+      "enabled": true,
+      "roles": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "guild_9",
+      "guild_id": 9,
+      "name": "墨丘利财团",
+      "enabled": true,
+      "roles": [
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "guild_10",
+      "guild_id": 10,
+      "name": "暮光流星群",
+      "enabled": true,
+      "roles": [
+        "",
+        "",
+        ""
+      ]
+    }
+  ],
+  "guild_initial_runtime": {}
+}

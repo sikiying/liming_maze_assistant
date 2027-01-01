@@ -1,0 +1,36 @@
+Native labyrinth opening and session handoff
+
+Protocol and route-selection design adapted from:
+  wbero/limingjie-assistant
+  https://github.com/wbero/limingjie-assistant
+  protocol/bilibili, protocol/labyrinth, labyrinth/RouteSearch.kt,
+  labyrinth/LabyrinthRerollOptions.kt, automation/session/GameSessionResetWorkflow.kt
+
+The reference project's own contributions are licensed under CC BY-NC-SA 4.0:
+  https://creativecommons.org/licenses/by-nc-sa/4.0/
+Attribution, noncommercial use and share-alike conditions apply to adaptations.
+The reference project also credits cc004/autopcr and 花阳亲的米团子 for its
+labyrinth opening approach. Third-party game materials retain their rights.
+
+Local changes (2026-10-13): Python desktop implementation, selected-device ADB
+metadata, local credential encryption, direct API opening/map selection, and
+handoff to the desktop certificate proxy. No game APK is repackaged.
+
+Channel server catalog and login parameters were checked against reference
+commit 63c42a5201a43acad465df6f288b42ae5586d5df, including GameServer.kt,
+BilibiliNativeLoginCoordinator.kt, AndroidGameProtocolProfileFactory.kt and
+android/docs/channel-servers.md. Local additions: encrypted per-account channel
+selection, selected-client validation and matching desktop capture/restart.
+
+Channel SDK game-login assistance (2026-11-16) additionally references
+wbero/limingjie-assistant commit b809b196988b019571caf5679ccf8d7ebb7f072d:
+  automation/session/ChannelLoginPrompts.kt,
+  automation/session/GameClientHardCloser.kt,
+  automation/session/GameSessionResetWorkflow.kt,
+  android/docs/channel-servers.md.
+Local adaptations in native_channel_game_login.py and native_channel_auth.py:
+selected-device ADB cold-stop with process confirmation, temporary SDK portrait
+waiting without restarting capture, explicitly matched Aligames login-history
+selection, and independent game-data verification before credential saving.
+Platform authorization remains in the corresponding game SDK. No unverified
+Xiaomi/vivo/OPPO/Aligames/MuMu/Tencent password API is attributed to that source.

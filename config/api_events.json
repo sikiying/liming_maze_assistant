@@ -1,0 +1,385 @@
+{
+  "api_event_settings": [
+    {
+      "event_id": 1101,
+      "name": "公会管理协会",
+      "selected_choice_id": null,
+      "click_type": "guild_partner",
+      "options": [
+        {
+          "choice_id": 11011,
+          "text": "坦克型随机印记×2＋金币200",
+          "position": "left"
+        },
+        {
+          "choice_id": 11012,
+          "text": "治疗型随机印记×2＋金币200",
+          "position": "right"
+        }
+      ]
+    },
+    {
+      "event_id": 1102,
+      "name": "公会管理协会",
+      "selected_choice_id": null,
+      "click_type": "guild_partner",
+      "options": [
+        {
+          "choice_id": 11021,
+          "text": "强化型随机印记×2＋金币200",
+          "position": "left"
+        },
+        {
+          "choice_id": 11022,
+          "text": "增益型随机印记×2＋金币200",
+          "position": "right"
+        }
+      ]
+    },
+    {
+      "event_id": 1103,
+      "name": "公会管理协会",
+      "selected_choice_id": null,
+      "click_type": "guild_partner",
+      "options": [
+        {
+          "choice_id": 11031,
+          "text": "减益型随机印记×2＋金币200",
+          "position": "left"
+        },
+        {
+          "choice_id": 11032,
+          "text": "干扰型随机印记×2＋金币200",
+          "position": "right"
+        }
+      ]
+    },
+    {
+      "event_id": 1104,
+      "name": "公会管理协会",
+      "selected_choice_id": null,
+      "click_type": "guild_partner",
+      "options": [
+        {
+          "choice_id": 11041,
+          "text": "攻击型随机印记×2＋金币200",
+          "position": "left"
+        },
+        {
+          "choice_id": 11042,
+          "text": "破防型随机印记×2＋金币200",
+          "position": "right"
+        }
+      ]
+    },
+    {
+      "event_id": 1105,
+      "name": "魔物斗技场",
+      "selected_choice_id": null,
+      "click_type": "arena",
+      "options": [
+        {
+          "choice_id": 11051,
+          "text": "挑战普通战斗＋金币200",
+          "position": "left"
+        },
+        {
+          "choice_id": 11052,
+          "text": "挑战极难战斗＋金币300",
+          "position": "right"
+        }
+      ]
+    },
+    {
+      "event_id": 1107,
+      "name": "不可思议的石板",
+      "selected_choice_id": null,
+      "click_type": "mysterious_slab",
+      "options": [
+        {
+          "choice_id": 11073,
+          "text": "金币1500或2000，各50%",
+          "position": "left"
+        },
+        {
+          "choice_id": 11072,
+          "text": "随机职能选择印记×1或全体选择印记×1，各50%",
+          "position": "middle"
+        },
+        {
+          "choice_id": 11071,
+          "text": "★2或★3迷宫遗物×1，各50%",
+          "position": "right"
+        }
+      ]
+    },
+    {
+      "event_id": 1108,
+      "name": "地下城迷路",
+      "selected_choice_id": null,
+      "click_type": "dungeon_lost",
+      "options": [
+        {
+          "choice_id": 11082,
+          "text": "走左边，金币1000",
+          "position": "left"
+        },
+        {
+          "choice_id": 11081,
+          "text": "走右边，★1迷宫遗物×1或随机职能随机印记×2，各50%",
+          "position": "right"
+        }
+      ]
+    },
+    {
+      "event_id": 1109,
+      "name": "魔物斗技场",
+      "selected_choice_id": null,
+      "click_type": "arena",
+      "options": [
+        {
+          "choice_id": 11091,
+          "text": "挑战普通战斗＋金币300",
+          "position": "left"
+        },
+        {
+          "choice_id": 11092,
+          "text": "挑战极难战斗＋金币450",
+          "position": "right"
+        }
+      ]
+    },
+    {
+      "event_id": 1110,
+      "name": "石头剪刀布",
+      "selected_choice_id": null,
+      "click_type": "rock_paper_scissors",
+      "options": [
+        {
+          "choice_id": 11101,
+          "text": "石头；胜利获得金币3000，失败获得金币1000",
+          "position": "left"
+        },
+        {
+          "choice_id": 11102,
+          "text": "剪刀；胜利获得金币3000，失败获得金币1000",
+          "position": "middle"
+        },
+        {
+          "choice_id": 11103,
+          "text": "布；胜利获得金币3000，失败获得金币1000",
+          "position": "right"
+        }
+      ]
+    },
+    {
+      "event_id": 1111,
+      "name": "箱子传出声音",
+      "selected_choice_id": null,
+      "click_type": "voice_from_chest",
+      "options": [
+        {
+          "choice_id": 11111,
+          "text": "“弟弟，这边这边”，金币2000",
+          "position": "left"
+        },
+        {
+          "choice_id": 11112,
+          "text": "“哥哥，在这边哦”，★1～3迷宫遗物×1",
+          "position": "right"
+        }
+      ]
+    },
+    {
+      "event_id": 1112,
+      "name": "活动会场出现魔物",
+      "selected_choice_id": null,
+      "click_type": "activity_monster",
+      "options": [
+        {
+          "choice_id": 11121,
+          "text": "“见识下御久间流的剑术吧”，金币2000",
+          "position": "left"
+        },
+        {
+          "choice_id": 11122,
+          "text": "“这里就交给我们吧”，纯成为伙伴＋全体随机印记×2～4",
+          "position": "right"
+        }
+      ]
+    },
+    {
+      "event_id": 1113,
+      "name": "魔物斗技场",
+      "selected_choice_id": null,
+      "click_type": "arena",
+      "options": [
+        {
+          "choice_id": 11131,
+          "text": "挑战普通战斗＋金币400",
+          "position": "left"
+        },
+        {
+          "choice_id": 11132,
+          "text": "挑战极难战斗＋金币600",
+          "position": "right"
+        }
+      ]
+    },
+    {
+      "event_id": 1117,
+      "name": "魔物斗技场",
+      "selected_choice_id": null,
+      "click_type": "arena",
+      "options": [
+        {
+          "choice_id": 11171,
+          "text": "挑战普通战斗＋金币500",
+          "position": "left"
+        },
+        {
+          "choice_id": 11172,
+          "text": "挑战极难战斗＋金币750",
+          "position": "right"
+        }
+      ]
+    },
+    {
+      "event_id": 1314,
+      "name": "发现钓鱼地点",
+      "selected_choice_id": null,
+      "click_type": "fishing_spot",
+      "options": [
+        {
+          "choice_id": 13141,
+          "text": "悠闲钓鱼；50%获得★1迷宫遗物×1，并进入下一个事件",
+          "position": "middle"
+        }
+      ]
+    },
+    {
+      "event_id": 1315,
+      "name": "郊游好天气",
+      "selected_choice_id": null,
+      "click_type": "",
+      "options": [
+        {
+          "choice_id": 13151,
+          "text": "一起做料理；50%进入下一个事件",
+          "position": "middle"
+        }
+      ]
+    },
+    {
+      "event_id": 1316,
+      "name": "老虎机",
+      "selected_choice_id": null,
+      "click_type": "slot_machine_gamble_stage_1",
+      "options": [
+        {
+          "choice_id": 13161,
+          "text": "挑战；50%获得金币2000，并进入下一个事件",
+          "position": "middle"
+        }
+      ]
+    },
+    {
+      "event_id": 2314,
+      "name": "再钓一次",
+      "selected_choice_id": null,
+      "click_type": "fishing_spot",
+      "options": [
+        {
+          "choice_id": 23141,
+          "text": "再挑战一次；25%获得★2迷宫遗物×1，并进入下一个事件",
+          "position": "middle"
+        }
+      ]
+    },
+    {
+      "event_id": 2315,
+      "name": "料理完成，食材剩余",
+      "selected_choice_id": null,
+      "click_type": "",
+      "options": [
+        {
+          "choice_id": 23152,
+          "text": "已经足够；随机职能随机印记×2",
+          "position": "left"
+        },
+        {
+          "choice_id": 23151,
+          "text": "还没吃够；50%进入下一个事件",
+          "position": "right"
+        }
+      ]
+    },
+    {
+      "event_id": 2316,
+      "name": "老虎机再挑战",
+      "selected_choice_id": null,
+      "click_type": "slot_machine_gamble_stage_2",
+      "options": [
+        {
+          "choice_id": 23162,
+          "text": "到这里就行了；挑战结束",
+          "position": "left"
+        },
+        {
+          "choice_id": 23161,
+          "text": "继续；50%获得金币4000，并进入下一个事件",
+          "position": "right"
+        }
+      ]
+    },
+    {
+      "event_id": 3314,
+      "name": "最后一次钓鱼",
+      "selected_choice_id": null,
+      "click_type": "fishing_spot",
+      "options": [
+        {
+          "choice_id": 33141,
+          "text": "最后再挑战一次；10%获得★3迷宫遗物×1",
+          "position": "middle"
+        }
+      ]
+    },
+    {
+      "event_id": 3315,
+      "name": "料理完美，食材仍剩余",
+      "selected_choice_id": null,
+      "click_type": "",
+      "options": [
+        {
+          "choice_id": 33152,
+          "text": "吃不完了；随机职能选择印记×2",
+          "position": "left"
+        },
+        {
+          "choice_id": 33151,
+          "text": "再一下就好；50%获得全体选择印记×2",
+          "position": "right"
+        }
+      ]
+    },
+    {
+      "event_id": 3316,
+      "name": "老虎机最后一发",
+      "selected_choice_id": null,
+      "click_type": "slot_machine_gamble_stage_3",
+      "options": [
+        {
+          "choice_id": 33162,
+          "text": "放弃；挑战结束",
+          "position": "left"
+        },
+        {
+          "choice_id": 33161,
+          "text": "继续；50%获得金币8000",
+          "position": "right"
+        }
+      ]
+    }
+  ]
+}

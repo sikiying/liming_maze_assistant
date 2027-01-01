@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "versions_dir": "client_versions",
+  "updates_dir": "updates",
+  "auto_import": true,
+  "auto_activate_latest": true,
+  "scan_interval_seconds": 10
+}

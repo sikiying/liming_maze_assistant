@@ -1,0 +1,64 @@
+Huawei channel QR experiment — 2026-10-19
+
+Page 25 now offers 华为扫码（实验） for cn-huawei. Restart the source application,
+select a device containing com.bilibili.priconne.huawei on page 8, select Huawei
+on page 25, and click 显示二维码并验证. Scan using a phone already signed into
+Huawei Account and confirm on the phone. No username or password is required.
+
+The selected game is stopped before testing to avoid concurrent game sessions.
+The QR image is generated locally in memory from Huawei's HTTPS response. Each
+test uses a new cookie jar, a new QR session and a transient device identifier.
+No saved accounts, browser cookies or emulator account files are consulted.
+Cancellation, expiration, completion and closing the page dismiss the QR.
+No root or certificate proxy is needed for this test method.
+
+Stages are independent: device -> Huawei QR authentication -> Huawei game
+authorization -> Bili UO exchange -> game credentials -> game login -> player
+data. Success requires both a successful independent game login and a valid
+load/index response matching that game's viewer_id. Platform authentication
+alone is never reported as game-login success. Account restrictions or requests
+for additional verification stop the test; do those steps in the official game.
+
+Verified without an account:
+- The live official getqrInfo endpoint returned a QR with about 180 seconds TTL.
+- The image produced by the new implementation decoded to the same login URL.
+- The unscanned async response was resultCode 103000200, "Please to login."
+- Static inspection of the installed 11.7.2 Huawei game: package above, Huawei
+  app_id 101453865, Bili app_id 4058, cp_id 1, channel_id 25, channel SDK 12.6.8,
+  UO SDK 3.5.6. HuaweiGameSdkImp.huaweiLoginSuccess passes Player.getPlayerId()
+  and Player.getPlayerSign() to UserParam and getSignTs() as huawei_timestamp.
+  BSGameSdkProxyApi.getLoginParams forwards these into the channel UO request.
+
+Still unverified:
+- A real phone confirmation, Huawei game authorization and UO exchange for PCR.
+- Compatibility of getGameAuthSign's gameAuthSign/ts with this game's legacy
+  PlayerSign/signTs fields. The experimental exchange attempts that mapping;
+  only an actual accepted UO exchange and game-data response can confirm it.
+- Huawei password login. QR support is not evidence of password direct login.
+
+Protocol references (independently implemented, no reference program executed):
+https://consumer.huawei.com/cn/support/content/zh-cn00443930/
+https://consumer.huawei.com/cn/support/content/zh-cn00447295/
+https://developer.huawei.com/consumer/cn/codelab/HMSGameKit/index.html
+https://github.com/KKeygen/idv-login/tree/5359586d53f449bf5836aa8753d472863dfd500c
+The last reference is GPL-3.0 and targets other games; it is not a PCR success
+report. Its endpoint names and protocol field relationships were researched.
+
+Offline validation: 70 tests passed across test_native_huawei_login,
+test_server_login_test, test_server_login_test_page, test_native_4399_login,
+test_release_configuration and test_shop_release_catalog. Synthetic protocol
+fixtures verify stage gates, cancellation/expiry, HTTPS/redirect constraints,
+secret redaction, QR roundtrip and UI cleanup. They are not live account proof.
+
+Release account privacy:
+The Windows-user encrypted native-game.dpapi store contains the entire account
+registry, including account names and usernames. It remains outside the app
+folder in the current user's home and is not copied by either build script.
+release_config.py also recursively blanks account identities, account lists,
+uid/player/viewer IDs and credentials in exported configuration. Both build
+scripts already invoke this exporter. Its validation now rejects copied account
+stores, legacy combined config and nonempty runtime data/log/cache directories.
+Source configuration and local saved accounts are preserved. A new Windows user
+starts with an empty saved-account list. Reusing an existing Windows user's local
+store intentionally continues to show that user's own previously saved accounts.
+No executable has been rebuilt as part of this change.

@@ -1,0 +1,3379 @@
+{
+  "data": {
+    "block_id": 50701,
+    "status": {
+      "type": 0
+    },
+    "unit_list": [
+      {
+        "unit_id": 100601,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 101101,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 101301,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 102701,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 104601,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 105201,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 106701,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 107901,
+        "unit_type": 2,
+        "unit_data": {
+          "id": 107901,
+          "unit_rarity": 3,
+          "battle_rarity": 0,
+          "unit_level": 320,
+          "promotion_level": 34,
+          "exceed_stage": 0,
+          "unit_exp": 0,
+          "get_time": 0,
+          "union_burst": [
+            {
+              "null": 1,
+              "skill_id": 1079001,
+              "skill_level": 320
+            }
+          ],
+          "main_skill": [
+            {
+              "null": 1,
+              "skill_id": 1079212,
+              "skill_level": 320
+            },
+            {
+              "null": 1,
+              "skill_id": 1079013,
+              "skill_level": 320
+            }
+          ],
+          "ex_skill": [
+            {
+              "null": 1,
+              "skill_id": 1079501,
+              "skill_level": 320
+            }
+          ],
+          "free_skill": [],
+          "equip_slot": [
+            {
+              "id": 10007035,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10007034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10034034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10043033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10055034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10055033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            }
+          ],
+          "unique_equip_slot": [
+            {
+              "id": 130791,
+              "is_slot": 1,
+              "enhancement_level": 30,
+              "enhancement_pt": 490,
+              "rank": 1
+            },
+            {
+              "id": 130792,
+              "is_slot": 1,
+              "enhancement_level": 0,
+              "enhancement_pt": 50,
+              "rank": 1
+            }
+          ],
+          "ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "cb_ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "bonus_param": [],
+          "unit_param": {
+            "base_param": {
+              "hp": 39553.0,
+              "atk": 39936.0,
+              "magic_str": 0.0,
+              "def": 506.0,
+              "magic_def": 526.0,
+              "physical_critical": 2035.0,
+              "magic_critical": 0.0,
+              "wave_hp_recovery": 4260.0,
+              "wave_energy_recovery": 162.0,
+              "dodge": 52.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 9.0,
+              "hp_recovery_rate": 30.0,
+              "energy_recovery_rate": 14.0,
+              "energy_reduce_rate": 0.0,
+              "accuracy": 64.0
+            },
+            "equip_param": {
+              "hp": 1240.0,
+              "atk": 7050.0,
+              "magic_str": 0.0,
+              "def": 32.0,
+              "magic_def": 32.0,
+              "physical_critical": 130.0,
+              "magic_critical": 0.0,
+              "wave_hp_recovery": 0.0,
+              "wave_energy_recovery": 0.0,
+              "dodge": 0.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 0.0,
+              "hp_recovery_rate": 0.0,
+              "energy_recovery_rate": 3.0,
+              "energy_reduce_rate": 0.0,
+              "accuracy": 0.0
+            },
+            "bonus_param": [],
+            "passive_skill_param": {
+              "hp": 0,
+              "atk": 4815.0,
+              "def": 0,
+              "magic_str": 0,
+              "magic_def": 0,
+              "physical_critical": 0,
+              "magic_critical": 0,
+              "dodge": 0,
+              "life_steal": 0,
+              "wave_hp_recovery": 0,
+              "wave_energy_recovery": 0,
+              "physical_penetrate": 0,
+              "magic_penetrate": 0,
+              "energy_recovery_rate": 0,
+              "hp_recovery_rate": 0,
+              "energy_reduce_rate": 0,
+              "accuracy": 0
+            }
+          },
+          "skin_data": {
+            "icon_skin_id": 0,
+            "sd_skin_id": 0,
+            "still_skin_id": 0,
+            "motion_id": 0
+          }
+        }
+      },
+      {
+        "unit_id": 108201,
+        "unit_type": 2,
+        "unit_data": {
+          "id": 108201,
+          "unit_rarity": 3,
+          "battle_rarity": 0,
+          "unit_level": 320,
+          "promotion_level": 34,
+          "exceed_stage": 0,
+          "unit_exp": 0,
+          "get_time": 0,
+          "union_burst": [
+            {
+              "null": 1,
+              "skill_id": 1082001,
+              "skill_level": 320
+            }
+          ],
+          "main_skill": [
+            {
+              "null": 1,
+              "skill_id": 1082212,
+              "skill_level": 320
+            },
+            {
+              "null": 1,
+              "skill_id": 1082013,
+              "skill_level": 320
+            }
+          ],
+          "ex_skill": [
+            {
+              "null": 1,
+              "skill_id": 1082501,
+              "skill_level": 320
+            }
+          ],
+          "free_skill": [],
+          "equip_slot": [
+            {
+              "id": 10010035,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10010034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10028034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10028033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10055034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10055033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            }
+          ],
+          "unique_equip_slot": [
+            {
+              "id": 130821,
+              "is_slot": 1,
+              "enhancement_level": 30,
+              "enhancement_pt": 490,
+              "rank": 1
+            },
+            {
+              "id": 130822,
+              "is_slot": 1,
+              "enhancement_level": 0,
+              "enhancement_pt": 50,
+              "rank": 1
+            }
+          ],
+          "ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "cb_ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "bonus_param": [],
+          "unit_param": {
+            "base_param": {
+              "hp": 44125.0,
+              "atk": 38254.0,
+              "magic_str": 0.0,
+              "def": 633.0,
+              "magic_def": 581.0,
+              "physical_critical": 1643.0,
+              "magic_critical": 0.0,
+              "wave_hp_recovery": 2075.0,
+              "wave_energy_recovery": 245.0,
+              "dodge": 42.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 9.0,
+              "hp_recovery_rate": 45.0,
+              "energy_recovery_rate": 37.0,
+              "energy_reduce_rate": 10.0,
+              "accuracy": 75.0
+            },
+            "equip_param": {
+              "hp": 0.0,
+              "atk": 6826.0,
+              "magic_str": 0.0,
+              "def": 52.0,
+              "magic_def": 52.0,
+              "physical_critical": 167.0,
+              "magic_critical": 0.0,
+              "wave_hp_recovery": 0.0,
+              "wave_energy_recovery": 0.0,
+              "dodge": 0.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 0.0,
+              "hp_recovery_rate": 0.0,
+              "energy_recovery_rate": 0.0,
+              "energy_reduce_rate": 0.0,
+              "accuracy": 0.0
+            },
+            "bonus_param": [],
+            "passive_skill_param": {
+              "hp": 0,
+              "atk": 4815.0,
+              "def": 0,
+              "magic_str": 0,
+              "magic_def": 0,
+              "physical_critical": 0,
+              "magic_critical": 0,
+              "dodge": 0,
+              "life_steal": 0,
+              "wave_hp_recovery": 0,
+              "wave_energy_recovery": 0,
+              "physical_penetrate": 0,
+              "magic_penetrate": 0,
+              "energy_recovery_rate": 0,
+              "hp_recovery_rate": 0,
+              "energy_reduce_rate": 0,
+              "accuracy": 0
+            }
+          },
+          "skin_data": {
+            "icon_skin_id": 0,
+            "sd_skin_id": 0,
+            "still_skin_id": 0,
+            "motion_id": 0
+          }
+        }
+      },
+      {
+        "unit_id": 109501,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 110801,
+        "unit_type": 2,
+        "unit_data": {
+          "id": 110801,
+          "unit_rarity": 3,
+          "battle_rarity": 0,
+          "unit_level": 320,
+          "promotion_level": 34,
+          "exceed_stage": 0,
+          "unit_exp": 0,
+          "get_time": 0,
+          "union_burst": [
+            {
+              "null": 1,
+              "skill_id": 1108001,
+              "skill_level": 320
+            }
+          ],
+          "main_skill": [
+            {
+              "null": 1,
+              "skill_id": 1108012,
+              "skill_level": 320
+            },
+            {
+              "null": 1,
+              "skill_id": 1108003,
+              "skill_level": 320
+            }
+          ],
+          "ex_skill": [
+            {
+              "null": 1,
+              "skill_id": 1108501,
+              "skill_level": 320
+            }
+          ],
+          "free_skill": [],
+          "equip_slot": [
+            {
+              "id": 10007035,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10007034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10034034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10043033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10055034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10055033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            }
+          ],
+          "unique_equip_slot": [
+            {
+              "id": 131081,
+              "is_slot": 1,
+              "enhancement_level": 30,
+              "enhancement_pt": 490,
+              "rank": 1
+            }
+          ],
+          "ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "cb_ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "bonus_param": [],
+          "unit_param": {
+            "base_param": {
+              "hp": 39770.0,
+              "atk": 40148.0,
+              "magic_str": 0.0,
+              "def": 504.0,
+              "magic_def": 389.0,
+              "physical_critical": 1958.0,
+              "magic_critical": 0.0,
+              "wave_hp_recovery": 4260.0,
+              "wave_energy_recovery": 162.0,
+              "dodge": 48.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 9.0,
+              "hp_recovery_rate": 30.0,
+              "energy_recovery_rate": 14.0,
+              "energy_reduce_rate": 0.0,
+              "accuracy": 64.0
+            },
+            "equip_param": {
+              "hp": 740.0,
+              "atk": 6243.0,
+              "magic_str": 0.0,
+              "def": 24.0,
+              "magic_def": 24.0,
+              "physical_critical": 142.0,
+              "magic_critical": 0.0,
+              "wave_hp_recovery": 0.0,
+              "wave_energy_recovery": 0.0,
+              "dodge": 0.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 0.0,
+              "hp_recovery_rate": 0.0,
+              "energy_recovery_rate": 5.0,
+              "energy_reduce_rate": 0.0,
+              "accuracy": 0.0
+            },
+            "bonus_param": [],
+            "passive_skill_param": {
+              "hp": 0,
+              "atk": 4815.0,
+              "def": 0,
+              "magic_str": 0,
+              "magic_def": 0,
+              "physical_critical": 0,
+              "magic_critical": 0,
+              "dodge": 0,
+              "life_steal": 0,
+              "wave_hp_recovery": 0,
+              "wave_energy_recovery": 0,
+              "physical_penetrate": 0,
+              "magic_penetrate": 0,
+              "energy_recovery_rate": 0,
+              "hp_recovery_rate": 0,
+              "energy_reduce_rate": 0,
+              "accuracy": 0
+            }
+          },
+          "skin_data": {
+            "icon_skin_id": 0,
+            "sd_skin_id": 0,
+            "still_skin_id": 0,
+            "motion_id": 0
+          }
+        }
+      },
+      {
+        "unit_id": 111401,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 111501,
+        "unit_type": 2,
+        "unit_data": {
+          "id": 111501,
+          "unit_rarity": 3,
+          "battle_rarity": 0,
+          "unit_level": 320,
+          "promotion_level": 34,
+          "exceed_stage": 0,
+          "unit_exp": 0,
+          "get_time": 0,
+          "union_burst": [
+            {
+              "null": 1,
+              "skill_id": 1115001,
+              "skill_level": 320
+            }
+          ],
+          "main_skill": [
+            {
+              "null": 1,
+              "skill_id": 1115012,
+              "skill_level": 320
+            },
+            {
+              "null": 1,
+              "skill_id": 1115013,
+              "skill_level": 320
+            }
+          ],
+          "ex_skill": [
+            {
+              "null": 1,
+              "skill_id": 1115501,
+              "skill_level": 320
+            }
+          ],
+          "free_skill": [],
+          "equip_slot": [
+            {
+              "id": 10001035,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10001034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10034034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10001033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10055034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10055033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            }
+          ],
+          "unique_equip_slot": [
+            {
+              "id": 131151,
+              "is_slot": 1,
+              "enhancement_level": 30,
+              "enhancement_pt": 490,
+              "rank": 1
+            },
+            {
+              "id": 131152,
+              "is_slot": 1,
+              "enhancement_level": 0,
+              "enhancement_pt": 50,
+              "rank": 1
+            }
+          ],
+          "ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "cb_ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "bonus_param": [],
+          "unit_param": {
+            "base_param": {
+              "hp": 46390.0,
+              "atk": 42454.0,
+              "magic_str": 0.0,
+              "def": 391.0,
+              "magic_def": 320.0,
+              "physical_critical": 1722.0,
+              "magic_critical": 0.0,
+              "wave_hp_recovery": 900.0,
+              "wave_energy_recovery": 201.0,
+              "dodge": 3.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 9.0,
+              "hp_recovery_rate": 30.0,
+              "energy_recovery_rate": 25.0,
+              "energy_reduce_rate": 0.0,
+              "accuracy": 44.0
+            },
+            "equip_param": {
+              "hp": 2540.0,
+              "atk": 7497.0,
+              "magic_str": 0.0,
+              "def": 12.0,
+              "magic_def": 12.0,
+              "physical_critical": 103.0,
+              "magic_critical": 0.0,
+              "wave_hp_recovery": 0.0,
+              "wave_energy_recovery": 0.0,
+              "dodge": 0.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 0.0,
+              "hp_recovery_rate": 0.0,
+              "energy_recovery_rate": 2.0,
+              "energy_reduce_rate": 3.0,
+              "accuracy": 0.0
+            },
+            "bonus_param": [],
+            "passive_skill_param": {
+              "hp": 0,
+              "atk": 4815.0,
+              "def": 0,
+              "magic_str": 0,
+              "magic_def": 0,
+              "physical_critical": 0,
+              "magic_critical": 0,
+              "dodge": 0,
+              "life_steal": 0,
+              "wave_hp_recovery": 0,
+              "wave_energy_recovery": 0,
+              "physical_penetrate": 0,
+              "magic_penetrate": 0,
+              "energy_recovery_rate": 0,
+              "hp_recovery_rate": 0,
+              "energy_reduce_rate": 0,
+              "accuracy": 0
+            }
+          },
+          "skin_data": {
+            "icon_skin_id": 0,
+            "sd_skin_id": 0,
+            "still_skin_id": 0,
+            "motion_id": 0
+          }
+        }
+      },
+      {
+        "unit_id": 113501,
+        "unit_type": 2,
+        "unit_data": {
+          "id": 113501,
+          "unit_rarity": 3,
+          "battle_rarity": 0,
+          "unit_level": 320,
+          "promotion_level": 34,
+          "exceed_stage": 0,
+          "unit_exp": 0,
+          "get_time": 0,
+          "union_burst": [
+            {
+              "null": 1,
+              "skill_id": 1135001,
+              "skill_level": 320
+            }
+          ],
+          "main_skill": [
+            {
+              "null": 1,
+              "skill_id": 1135012,
+              "skill_level": 320
+            },
+            {
+              "null": 1,
+              "skill_id": 1135003,
+              "skill_level": 320
+            }
+          ],
+          "ex_skill": [
+            {
+              "null": 1,
+              "skill_id": 1135501,
+              "skill_level": 320
+            }
+          ],
+          "free_skill": [],
+          "equip_slot": [
+            {
+              "id": 10025035,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10025034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10037034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10037033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10058034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10061033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            }
+          ],
+          "unique_equip_slot": [
+            {
+              "id": 131351,
+              "is_slot": 1,
+              "enhancement_level": 30,
+              "enhancement_pt": 490,
+              "rank": 1
+            }
+          ],
+          "ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "cb_ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "bonus_param": [],
+          "unit_param": {
+            "base_param": {
+              "hp": 50175.0,
+              "atk": 0.0,
+              "magic_str": 29816.0,
+              "def": 1182.0,
+              "magic_def": 1457.0,
+              "physical_critical": 0.0,
+              "magic_critical": 571.0,
+              "wave_hp_recovery": 1610.0,
+              "wave_energy_recovery": 221.0,
+              "dodge": 3.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 0.0,
+              "hp_recovery_rate": 157.0,
+              "energy_recovery_rate": 17.0,
+              "energy_reduce_rate": 21.0,
+              "accuracy": 0.0
+            },
+            "equip_param": {
+              "hp": 4380.0,
+              "atk": 0.0,
+              "magic_str": 4830.0,
+              "def": 112.0,
+              "magic_def": 142.0,
+              "physical_critical": 0.0,
+              "magic_critical": 34.0,
+              "wave_hp_recovery": 0.0,
+              "wave_energy_recovery": 0.0,
+              "dodge": 0.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 0.0,
+              "hp_recovery_rate": 0.0,
+              "energy_recovery_rate": 5.0,
+              "energy_reduce_rate": 0.0,
+              "accuracy": 0.0
+            },
+            "bonus_param": [],
+            "passive_skill_param": {
+              "hp": 0,
+              "atk": 0,
+              "def": 0,
+              "magic_str": 0,
+              "magic_def": 642.0,
+              "physical_critical": 0,
+              "magic_critical": 0,
+              "dodge": 0,
+              "life_steal": 0,
+              "wave_hp_recovery": 0,
+              "wave_energy_recovery": 0,
+              "physical_penetrate": 0,
+              "magic_penetrate": 0,
+              "energy_recovery_rate": 0,
+              "hp_recovery_rate": 0,
+              "energy_reduce_rate": 0,
+              "accuracy": 0
+            }
+          },
+          "skin_data": {
+            "icon_skin_id": 0,
+            "sd_skin_id": 0,
+            "still_skin_id": 0,
+            "motion_id": 0
+          }
+        }
+      },
+      {
+        "unit_id": 114501,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 117301,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 117501,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 117901,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 118101,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 118201,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 119001,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 120901,
+        "unit_type": 2,
+        "unit_data": {
+          "id": 120901,
+          "unit_rarity": 3,
+          "battle_rarity": 0,
+          "unit_level": 320,
+          "promotion_level": 34,
+          "exceed_stage": 0,
+          "unit_exp": 0,
+          "get_time": 0,
+          "union_burst": [
+            {
+              "null": 1,
+              "skill_id": 1209001,
+              "skill_level": 320
+            }
+          ],
+          "main_skill": [
+            {
+              "null": 1,
+              "skill_id": 1209012,
+              "skill_level": 320
+            },
+            {
+              "null": 1,
+              "skill_id": 1209203,
+              "skill_level": 320
+            }
+          ],
+          "ex_skill": [
+            {
+              "null": 1,
+              "skill_id": 1209501,
+              "skill_level": 320
+            }
+          ],
+          "free_skill": [],
+          "equip_slot": [
+            {
+              "id": 10022035,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10022034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10052034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10022033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10061034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10061033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            }
+          ],
+          "unique_equip_slot": [
+            {
+              "id": 132091,
+              "is_slot": 1,
+              "enhancement_level": 30,
+              "enhancement_pt": 490,
+              "rank": 1
+            }
+          ],
+          "ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "cb_ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "bonus_param": [],
+          "unit_param": {
+            "base_param": {
+              "hp": 28431.0,
+              "atk": 0.0,
+              "magic_str": 42062.0,
+              "def": 340.0,
+              "magic_def": 460.0,
+              "physical_critical": 0.0,
+              "magic_critical": 2077.0,
+              "wave_hp_recovery": 1280.0,
+              "wave_energy_recovery": 397.0,
+              "dodge": 0.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 6.0,
+              "hp_recovery_rate": 60.0,
+              "energy_recovery_rate": 22.0,
+              "energy_reduce_rate": 17.0,
+              "accuracy": 0.0
+            },
+            "equip_param": {
+              "hp": 735.0,
+              "atk": 0.0,
+              "magic_str": 6497.0,
+              "def": 8.0,
+              "magic_def": 8.0,
+              "physical_critical": 0.0,
+              "magic_critical": 113.0,
+              "wave_hp_recovery": 0.0,
+              "wave_energy_recovery": 0.0,
+              "dodge": 0.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 0.0,
+              "hp_recovery_rate": 0.0,
+              "energy_recovery_rate": 0.0,
+              "energy_reduce_rate": 0.0,
+              "accuracy": 0.0
+            },
+            "bonus_param": [],
+            "passive_skill_param": {
+              "hp": 0,
+              "atk": 0,
+              "def": 0,
+              "magic_str": 4815.0,
+              "magic_def": 0,
+              "physical_critical": 0,
+              "magic_critical": 0,
+              "dodge": 0,
+              "life_steal": 0,
+              "wave_hp_recovery": 0,
+              "wave_energy_recovery": 0,
+              "physical_penetrate": 0,
+              "magic_penetrate": 0,
+              "energy_recovery_rate": 0,
+              "hp_recovery_rate": 0,
+              "energy_reduce_rate": 0,
+              "accuracy": 0
+            }
+          },
+          "skin_data": {
+            "icon_skin_id": 0,
+            "sd_skin_id": 0,
+            "still_skin_id": 0,
+            "motion_id": 0
+          }
+        }
+      },
+      {
+        "unit_id": 121401,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 121501,
+        "unit_type": 2,
+        "unit_data": {
+          "id": 121501,
+          "unit_rarity": 3,
+          "battle_rarity": 0,
+          "unit_level": 320,
+          "promotion_level": 34,
+          "exceed_stage": 0,
+          "unit_exp": 0,
+          "get_time": 0,
+          "union_burst": [
+            {
+              "null": 1,
+              "skill_id": 1215001,
+              "skill_level": 320
+            }
+          ],
+          "main_skill": [
+            {
+              "null": 1,
+              "skill_id": 1215012,
+              "skill_level": 320
+            },
+            {
+              "null": 1,
+              "skill_id": 1215203,
+              "skill_level": 320
+            }
+          ],
+          "ex_skill": [
+            {
+              "null": 1,
+              "skill_id": 1215501,
+              "skill_level": 320
+            }
+          ],
+          "free_skill": [],
+          "equip_slot": [
+            {
+              "id": 10016035,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10019034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10028034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10016033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10055034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10055033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            }
+          ],
+          "unique_equip_slot": [
+            {
+              "id": 132151,
+              "is_slot": 1,
+              "enhancement_level": 30,
+              "enhancement_pt": 490,
+              "rank": 1
+            }
+          ],
+          "ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "cb_ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "bonus_param": [],
+          "unit_param": {
+            "base_param": {
+              "hp": 39031.0,
+              "atk": 40606.0,
+              "magic_str": 10.0,
+              "def": 692.0,
+              "magic_def": 509.0,
+              "physical_critical": 1271.0,
+              "magic_critical": 0.0,
+              "wave_hp_recovery": 225.0,
+              "wave_energy_recovery": 71.0,
+              "dodge": 22.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 6.0,
+              "hp_recovery_rate": 50.0,
+              "energy_recovery_rate": 19.0,
+              "energy_reduce_rate": 0.0,
+              "accuracy": 27.0
+            },
+            "equip_param": {
+              "hp": 400.0,
+              "atk": 6289.0,
+              "magic_str": 0.0,
+              "def": 40.0,
+              "magic_def": 43.0,
+              "physical_critical": 58.0,
+              "magic_critical": 0.0,
+              "wave_hp_recovery": 0.0,
+              "wave_energy_recovery": 0.0,
+              "dodge": 0.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 0.0,
+              "hp_recovery_rate": 0.0,
+              "energy_recovery_rate": 0.0,
+              "energy_reduce_rate": 0.0,
+              "accuracy": 0.0
+            },
+            "bonus_param": [],
+            "passive_skill_param": {
+              "hp": 0,
+              "atk": 4815.0,
+              "def": 0,
+              "magic_str": 0,
+              "magic_def": 0,
+              "physical_critical": 0,
+              "magic_critical": 0,
+              "dodge": 0,
+              "life_steal": 0,
+              "wave_hp_recovery": 0,
+              "wave_energy_recovery": 0,
+              "physical_penetrate": 0,
+              "magic_penetrate": 0,
+              "energy_recovery_rate": 0,
+              "hp_recovery_rate": 0,
+              "energy_reduce_rate": 0,
+              "accuracy": 0
+            }
+          },
+          "skin_data": {
+            "icon_skin_id": 0,
+            "sd_skin_id": 0,
+            "still_skin_id": 0,
+            "motion_id": 0
+          }
+        }
+      },
+      {
+        "unit_id": 122301,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 122601,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 124501,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 124701,
+        "unit_type": 2,
+        "unit_data": {
+          "id": 124701,
+          "unit_rarity": 3,
+          "battle_rarity": 0,
+          "unit_level": 320,
+          "promotion_level": 34,
+          "exceed_stage": 0,
+          "unit_exp": 0,
+          "get_time": 0,
+          "union_burst": [
+            {
+              "null": 1,
+              "skill_id": 1247001,
+              "skill_level": 320
+            }
+          ],
+          "main_skill": [
+            {
+              "null": 1,
+              "skill_id": 1247012,
+              "skill_level": 320
+            },
+            {
+              "null": 1,
+              "skill_id": 1247003,
+              "skill_level": 320
+            }
+          ],
+          "ex_skill": [
+            {
+              "null": 1,
+              "skill_id": 1247501,
+              "skill_level": 320
+            }
+          ],
+          "free_skill": [],
+          "equip_slot": [
+            {
+              "id": 10001035,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10001034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10049034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10040033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10055034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10055033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            }
+          ],
+          "unique_equip_slot": [
+            {
+              "id": 132471,
+              "is_slot": 1,
+              "enhancement_level": 30,
+              "enhancement_pt": 490,
+              "rank": 1
+            }
+          ],
+          "ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "cb_ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "bonus_param": [],
+          "unit_param": {
+            "base_param": {
+              "hp": 48595.0,
+              "atk": 38209.0,
+              "magic_str": 0.0,
+              "def": 599.0,
+              "magic_def": 593.0,
+              "physical_critical": 1484.0,
+              "magic_critical": 0.0,
+              "wave_hp_recovery": 1445.0,
+              "wave_energy_recovery": 163.0,
+              "dodge": 5.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 8.0,
+              "hp_recovery_rate": 30.0,
+              "energy_recovery_rate": 21.0,
+              "energy_reduce_rate": 1.0,
+              "accuracy": 48.0
+            },
+            "equip_param": {
+              "hp": 2970.0,
+              "atk": 5965.0,
+              "magic_str": 0.0,
+              "def": 30.0,
+              "magic_def": 30.0,
+              "physical_critical": 73.0,
+              "magic_critical": 0.0,
+              "wave_hp_recovery": 0.0,
+              "wave_energy_recovery": 0.0,
+              "dodge": 0.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 0.0,
+              "hp_recovery_rate": 0.0,
+              "energy_recovery_rate": 0.0,
+              "energy_reduce_rate": 0.0,
+              "accuracy": 0.0
+            },
+            "bonus_param": [],
+            "passive_skill_param": {
+              "hp": 0,
+              "atk": 4815.0,
+              "def": 0,
+              "magic_str": 0,
+              "magic_def": 0,
+              "physical_critical": 0,
+              "magic_critical": 0,
+              "dodge": 0,
+              "life_steal": 0,
+              "wave_hp_recovery": 0,
+              "wave_energy_recovery": 0,
+              "physical_penetrate": 0,
+              "magic_penetrate": 0,
+              "energy_recovery_rate": 0,
+              "hp_recovery_rate": 0,
+              "energy_reduce_rate": 0,
+              "accuracy": 0
+            }
+          },
+          "skin_data": {
+            "icon_skin_id": 0,
+            "sd_skin_id": 0,
+            "still_skin_id": 0,
+            "motion_id": 0
+          }
+        }
+      },
+      {
+        "unit_id": 125601,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 125701,
+        "unit_type": 2,
+        "unit_data": {
+          "id": 125701,
+          "unit_rarity": 3,
+          "battle_rarity": 0,
+          "unit_level": 320,
+          "promotion_level": 34,
+          "exceed_stage": 0,
+          "unit_exp": 0,
+          "get_time": 0,
+          "union_burst": [
+            {
+              "null": 1,
+              "skill_id": 1257001,
+              "skill_level": 320
+            }
+          ],
+          "main_skill": [
+            {
+              "null": 1,
+              "skill_id": 1257012,
+              "skill_level": 320
+            },
+            {
+              "null": 1,
+              "skill_id": 1257003,
+              "skill_level": 320
+            }
+          ],
+          "ex_skill": [
+            {
+              "null": 1,
+              "skill_id": 1257501,
+              "skill_level": 320
+            }
+          ],
+          "free_skill": [],
+          "equip_slot": [
+            {
+              "id": 10025035,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10025034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10037034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10037033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10061034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10061033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            }
+          ],
+          "unique_equip_slot": [
+            {
+              "id": 132571,
+              "is_slot": 1,
+              "enhancement_level": 30,
+              "enhancement_pt": 490,
+              "rank": 1
+            }
+          ],
+          "ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "cb_ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "bonus_param": [],
+          "unit_param": {
+            "base_param": {
+              "hp": 48195.0,
+              "atk": 0.0,
+              "magic_str": 33857.0,
+              "def": 925.0,
+              "magic_def": 1164.0,
+              "physical_critical": 0.0,
+              "magic_critical": 650.0,
+              "wave_hp_recovery": 1610.0,
+              "wave_energy_recovery": 221.0,
+              "dodge": 3.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 0.0,
+              "hp_recovery_rate": 157.0,
+              "energy_recovery_rate": 17.0,
+              "energy_reduce_rate": 21.0,
+              "accuracy": 0.0
+            },
+            "equip_param": {
+              "hp": 1813.0,
+              "atk": 0.0,
+              "magic_str": 5780.0,
+              "def": 64.0,
+              "magic_def": 64.0,
+              "physical_critical": 0.0,
+              "magic_critical": 48.0,
+              "wave_hp_recovery": 0.0,
+              "wave_energy_recovery": 0.0,
+              "dodge": 0.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 0.0,
+              "hp_recovery_rate": 0.0,
+              "energy_recovery_rate": 0.0,
+              "energy_reduce_rate": 0.0,
+              "accuracy": 0.0
+            },
+            "bonus_param": [],
+            "passive_skill_param": {
+              "hp": 0,
+              "atk": 0,
+              "def": 0,
+              "magic_str": 0,
+              "magic_def": 642.0,
+              "physical_critical": 0,
+              "magic_critical": 0,
+              "dodge": 0,
+              "life_steal": 0,
+              "wave_hp_recovery": 0,
+              "wave_energy_recovery": 0,
+              "physical_penetrate": 0,
+              "magic_penetrate": 0,
+              "energy_recovery_rate": 0,
+              "hp_recovery_rate": 0,
+              "energy_reduce_rate": 0,
+              "accuracy": 0
+            }
+          },
+          "skin_data": {
+            "icon_skin_id": 0,
+            "sd_skin_id": 0,
+            "still_skin_id": 0,
+            "motion_id": 0
+          }
+        }
+      },
+      {
+        "unit_id": 125801,
+        "unit_type": 2,
+        "unit_data": {
+          "id": 125801,
+          "unit_rarity": 3,
+          "battle_rarity": 0,
+          "unit_level": 320,
+          "promotion_level": 34,
+          "exceed_stage": 0,
+          "unit_exp": 0,
+          "get_time": 0,
+          "union_burst": [
+            {
+              "null": 1,
+              "skill_id": 1258001,
+              "skill_level": 320
+            }
+          ],
+          "main_skill": [
+            {
+              "null": 1,
+              "skill_id": 1258012,
+              "skill_level": 320
+            },
+            {
+              "null": 1,
+              "skill_id": 1258003,
+              "skill_level": 320
+            }
+          ],
+          "ex_skill": [
+            {
+              "null": 1,
+              "skill_id": 1258501,
+              "skill_level": 320
+            }
+          ],
+          "free_skill": [],
+          "equip_slot": [
+            {
+              "id": 10019035,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10019034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10028034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10019033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10055034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10055033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            }
+          ],
+          "unique_equip_slot": [
+            {
+              "id": 132581,
+              "is_slot": 1,
+              "enhancement_level": 30,
+              "enhancement_pt": 490,
+              "rank": 1
+            }
+          ],
+          "ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "cb_ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "bonus_param": [],
+          "unit_param": {
+            "base_param": {
+              "hp": 37666.0,
+              "atk": 42828.0,
+              "magic_str": 0.0,
+              "def": 389.0,
+              "magic_def": 352.0,
+              "physical_critical": 1467.0,
+              "magic_critical": 0.0,
+              "wave_hp_recovery": 1495.0,
+              "wave_energy_recovery": 144.0,
+              "dodge": 4.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 6.0,
+              "hp_recovery_rate": 30.0,
+              "energy_recovery_rate": 22.0,
+              "energy_reduce_rate": 0.0,
+              "accuracy": 44.0
+            },
+            "equip_param": {
+              "hp": 1200.0,
+              "atk": 6352.0,
+              "magic_str": 0.0,
+              "def": 22.0,
+              "magic_def": 22.0,
+              "physical_critical": 119.0,
+              "magic_critical": 0.0,
+              "wave_hp_recovery": 0.0,
+              "wave_energy_recovery": 0.0,
+              "dodge": 0.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 0.0,
+              "hp_recovery_rate": 0.0,
+              "energy_recovery_rate": 0.0,
+              "energy_reduce_rate": 0.0,
+              "accuracy": 0.0
+            },
+            "bonus_param": [],
+            "passive_skill_param": {
+              "hp": 0,
+              "atk": 4815.0,
+              "def": 0,
+              "magic_str": 0,
+              "magic_def": 0,
+              "physical_critical": 0,
+              "magic_critical": 0,
+              "dodge": 0,
+              "life_steal": 0,
+              "wave_hp_recovery": 0,
+              "wave_energy_recovery": 0,
+              "physical_penetrate": 0,
+              "magic_penetrate": 0,
+              "energy_recovery_rate": 0,
+              "hp_recovery_rate": 0,
+              "energy_reduce_rate": 0,
+              "accuracy": 0
+            }
+          },
+          "skin_data": {
+            "icon_skin_id": 0,
+            "sd_skin_id": 0,
+            "still_skin_id": 0,
+            "motion_id": 0
+          }
+        }
+      },
+      {
+        "unit_id": 126101,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 128501,
+        "unit_type": 2,
+        "unit_data": {
+          "id": 128501,
+          "unit_rarity": 3,
+          "battle_rarity": 0,
+          "unit_level": 320,
+          "promotion_level": 34,
+          "exceed_stage": 0,
+          "unit_exp": 0,
+          "get_time": 0,
+          "union_burst": [
+            {
+              "null": 1,
+              "skill_id": 1285001,
+              "skill_level": 320
+            }
+          ],
+          "main_skill": [
+            {
+              "null": 1,
+              "skill_id": 1285012,
+              "skill_level": 320
+            },
+            {
+              "null": 1,
+              "skill_id": 1285003,
+              "skill_level": 320
+            }
+          ],
+          "ex_skill": [
+            {
+              "null": 1,
+              "skill_id": 1285501,
+              "skill_level": 320
+            }
+          ],
+          "free_skill": [],
+          "equip_slot": [
+            {
+              "id": 10022035,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10022034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10052034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10046033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10061034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10061033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            }
+          ],
+          "unique_equip_slot": [
+            {
+              "id": 132851,
+              "is_slot": 1,
+              "enhancement_level": 30,
+              "enhancement_pt": 490,
+              "rank": 1
+            }
+          ],
+          "ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "cb_ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "bonus_param": [],
+          "unit_param": {
+            "base_param": {
+              "hp": 33384.0,
+              "atk": 0.0,
+              "magic_str": 38335.0,
+              "def": 453.0,
+              "magic_def": 615.0,
+              "physical_critical": 0.0,
+              "magic_critical": 1840.0,
+              "wave_hp_recovery": 1180.0,
+              "wave_energy_recovery": 354.0,
+              "dodge": 0.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 4.0,
+              "hp_recovery_rate": 49.0,
+              "energy_recovery_rate": 22.0,
+              "energy_reduce_rate": 16.0,
+              "accuracy": 0.0
+            },
+            "equip_param": {
+              "hp": 1000.0,
+              "atk": 0.0,
+              "magic_str": 6238.0,
+              "def": 16.0,
+              "magic_def": 16.0,
+              "physical_critical": 0.0,
+              "magic_critical": 126.0,
+              "wave_hp_recovery": 0.0,
+              "wave_energy_recovery": 0.0,
+              "dodge": 0.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 0.0,
+              "hp_recovery_rate": 0.0,
+              "energy_recovery_rate": 0.0,
+              "energy_reduce_rate": 0.0,
+              "accuracy": 0.0
+            },
+            "bonus_param": [],
+            "passive_skill_param": {
+              "hp": 0,
+              "atk": 0,
+              "def": 0,
+              "magic_str": 4815.0,
+              "magic_def": 0,
+              "physical_critical": 0,
+              "magic_critical": 0,
+              "dodge": 0,
+              "life_steal": 0,
+              "wave_hp_recovery": 0,
+              "wave_energy_recovery": 0,
+              "physical_penetrate": 0,
+              "magic_penetrate": 0,
+              "energy_recovery_rate": 0,
+              "hp_recovery_rate": 0,
+              "energy_reduce_rate": 0,
+              "accuracy": 0
+            }
+          },
+          "skin_data": {
+            "icon_skin_id": 0,
+            "sd_skin_id": 0,
+            "still_skin_id": 0,
+            "motion_id": 0
+          }
+        }
+      },
+      {
+        "unit_id": 130001,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 130801,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 131001,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 133001,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 133501,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 133601,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 133701,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 133901,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 134501,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 135701,
+        "unit_type": 2,
+        "unit_data": {
+          "id": 135701,
+          "unit_rarity": 3,
+          "battle_rarity": 0,
+          "unit_level": 320,
+          "promotion_level": 34,
+          "exceed_stage": 0,
+          "unit_exp": 0,
+          "get_time": 0,
+          "union_burst": [
+            {
+              "null": 1,
+              "skill_id": 1357001,
+              "skill_level": 320
+            }
+          ],
+          "main_skill": [
+            {
+              "null": 1,
+              "skill_id": 1357002,
+              "skill_level": 320
+            },
+            {
+              "null": 1,
+              "skill_id": 1357003,
+              "skill_level": 320
+            }
+          ],
+          "ex_skill": [
+            {
+              "null": 1,
+              "skill_id": 1357501,
+              "skill_level": 320
+            }
+          ],
+          "free_skill": [],
+          "equip_slot": [
+            {
+              "id": 10010035,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10010034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10028034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10028033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10055034,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            },
+            {
+              "id": 10055033,
+              "is_slot": 1,
+              "enhancement_level": 5,
+              "enhancement_pt": 1800
+            }
+          ],
+          "unique_equip_slot": [],
+          "ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "cb_ex_equip_slot": [
+            {
+              "slot": 1,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 2,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            },
+            {
+              "slot": 3,
+              "ex_equipment_id": 0,
+              "enhancement_pt": 0
+            }
+          ],
+          "bonus_param": [],
+          "unit_param": {
+            "base_param": {
+              "hp": 39962.0,
+              "atk": 38966.0,
+              "magic_str": 0.0,
+              "def": 699.0,
+              "magic_def": 604.0,
+              "physical_critical": 1795.0,
+              "magic_critical": 0.0,
+              "wave_hp_recovery": 2045.0,
+              "wave_energy_recovery": 255.0,
+              "dodge": 20.0,
+              "physical_penetrate": 0.0,
+              "magic_penetrate": 0.0,
+              "life_steal": 9.0,
+              "hp_recovery_rate": 20.0,
+              "energy_recovery_rate": 37.0,
+              "energy_reduce_rate": 15.0,
+              "accuracy": 62.0
+            },
+            "equip_param": {
+              "hp": 0,
+              "atk": 5914.0,
+              "magic_str": 0,
+              "def": 44.0,
+              "magic_def": 44.0,
+              "physical_critical": 92.0,
+              "magic_critical": 0,
+              "wave_hp_recovery": 0,
+              "wave_energy_recovery": 0,
+              "dodge": 0,
+              "physical_penetrate": 0,
+              "magic_penetrate": 0,
+              "life_steal": 0,
+              "hp_recovery_rate": 0,
+              "energy_recovery_rate": 0,
+              "energy_reduce_rate": 0,
+              "accuracy": 0
+            },
+            "bonus_param": [],
+            "passive_skill_param": {
+              "hp": 0,
+              "atk": 4815.0,
+              "def": 0,
+              "magic_str": 0,
+              "magic_def": 0,
+              "physical_critical": 0,
+              "magic_critical": 0,
+              "dodge": 0,
+              "life_steal": 0,
+              "wave_hp_recovery": 0,
+              "wave_energy_recovery": 0,
+              "physical_penetrate": 0,
+              "magic_penetrate": 0,
+              "energy_recovery_rate": 0,
+              "hp_recovery_rate": 0,
+              "energy_reduce_rate": 0,
+              "accuracy": 0
+            }
+          },
+          "skin_data": {
+            "icon_skin_id": 0,
+            "sd_skin_id": 0,
+            "still_skin_id": 0,
+            "motion_id": 0
+          }
+        }
+      },
+      {
+        "unit_id": 180601,
+        "unit_type": 1
+      },
+      {
+        "unit_id": 180801,
+        "unit_type": 1
+      }
+    ],
+    "relic_list": [
+      {
+        "relic_id": 11003,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 11004,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 12001,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 12004,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 12005,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 13001,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 13002,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 13004,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 15003,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 15004,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 15005,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 21001,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 21002,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 21004,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 21005,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 22002,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 22004,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 22005,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 25001,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 25003,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 25005,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 31003,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 32004,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 34003,
+        "effected_count": 0,
+        "enable": 1
+      },
+      {
+        "relic_id": 40003,
+        "effected_count": 18,
+        "enable": 1
+      },
+      {
+        "relic_id": 50003,
+        "effected_count": 0,
+        "enable": 1
+      }
+    ],
+    "map_list": [
+      {
+        "block_id": 10101,
+        "area": 1,
+        "column": 1,
+        "row": 1,
+        "block_type": 1,
+        "next_block_id_list": [
+          10201,
+          10202
+        ]
+      },
+      {
+        "block_id": 10201,
+        "area": 1,
+        "column": 2,
+        "row": 1,
+        "block_type": 2,
+        "next_block_id_list": [
+          10301,
+          10302,
+          10303
+        ]
+      },
+      {
+        "block_id": 10202,
+        "area": 1,
+        "column": 2,
+        "row": 2,
+        "block_type": 2,
+        "next_block_id_list": [
+          10303
+        ]
+      },
+      {
+        "block_id": 10301,
+        "area": 1,
+        "column": 3,
+        "row": 1,
+        "block_type": 4,
+        "next_block_id_list": [
+          10401,
+          10402
+        ]
+      },
+      {
+        "block_id": 10302,
+        "area": 1,
+        "column": 3,
+        "row": 2,
+        "block_type": 5,
+        "next_block_id_list": [
+          10402,
+          10403
+        ]
+      },
+      {
+        "block_id": 10303,
+        "area": 1,
+        "column": 3,
+        "row": 3,
+        "block_type": 5,
+        "next_block_id_list": [
+          10403
+        ]
+      },
+      {
+        "block_id": 10401,
+        "area": 1,
+        "column": 4,
+        "row": 1,
+        "block_type": 2,
+        "next_block_id_list": [
+          10501,
+          10502
+        ]
+      },
+      {
+        "block_id": 10402,
+        "area": 1,
+        "column": 4,
+        "row": 2,
+        "block_type": 2,
+        "next_block_id_list": [
+          10502,
+          10503
+        ]
+      },
+      {
+        "block_id": 10403,
+        "area": 1,
+        "column": 4,
+        "row": 3,
+        "block_type": 2,
+        "next_block_id_list": [
+          10503
+        ]
+      },
+      {
+        "block_id": 10501,
+        "area": 1,
+        "column": 5,
+        "row": 1,
+        "block_type": 5,
+        "next_block_id_list": [
+          10601
+        ]
+      },
+      {
+        "block_id": 10502,
+        "area": 1,
+        "column": 5,
+        "row": 2,
+        "block_type": 4,
+        "next_block_id_list": [
+          10601
+        ]
+      },
+      {
+        "block_id": 10503,
+        "area": 1,
+        "column": 5,
+        "row": 3,
+        "block_type": 5,
+        "next_block_id_list": [
+          10601
+        ]
+      },
+      {
+        "block_id": 10601,
+        "area": 1,
+        "column": 6,
+        "row": 1,
+        "block_type": 6,
+        "next_block_id_list": [
+          20101
+        ]
+      },
+      {
+        "block_id": 20101,
+        "area": 2,
+        "column": 1,
+        "row": 1,
+        "block_type": 1,
+        "next_block_id_list": [
+          20201,
+          20202,
+          20203
+        ]
+      },
+      {
+        "block_id": 20201,
+        "area": 2,
+        "column": 2,
+        "row": 1,
+        "block_type": 5,
+        "next_block_id_list": [
+          20301,
+          20302
+        ]
+      },
+      {
+        "block_id": 20202,
+        "area": 2,
+        "column": 2,
+        "row": 2,
+        "block_type": 5,
+        "next_block_id_list": [
+          20302
+        ]
+      },
+      {
+        "block_id": 20203,
+        "area": 2,
+        "column": 2,
+        "row": 3,
+        "block_type": 4,
+        "next_block_id_list": [
+          20302,
+          20303
+        ]
+      },
+      {
+        "block_id": 20301,
+        "area": 2,
+        "column": 3,
+        "row": 1,
+        "block_type": 2,
+        "next_block_id_list": [
+          20401
+        ]
+      },
+      {
+        "block_id": 20302,
+        "area": 2,
+        "column": 3,
+        "row": 2,
+        "block_type": 2,
+        "next_block_id_list": [
+          20401
+        ]
+      },
+      {
+        "block_id": 20303,
+        "area": 2,
+        "column": 3,
+        "row": 3,
+        "block_type": 2,
+        "next_block_id_list": [
+          20401,
+          20402
+        ]
+      },
+      {
+        "block_id": 20401,
+        "area": 2,
+        "column": 4,
+        "row": 1,
+        "block_type": 6,
+        "next_block_id_list": [
+          20501,
+          20502
+        ]
+      },
+      {
+        "block_id": 20402,
+        "area": 2,
+        "column": 4,
+        "row": 2,
+        "block_type": 7,
+        "next_block_id_list": [
+          20502,
+          20503
+        ]
+      },
+      {
+        "block_id": 20501,
+        "area": 2,
+        "column": 5,
+        "row": 1,
+        "block_type": 3,
+        "next_block_id_list": [
+          20601,
+          20602
+        ]
+      },
+      {
+        "block_id": 20502,
+        "area": 2,
+        "column": 5,
+        "row": 2,
+        "block_type": 2,
+        "next_block_id_list": [
+          20602
+        ]
+      },
+      {
+        "block_id": 20503,
+        "area": 2,
+        "column": 5,
+        "row": 3,
+        "block_type": 2,
+        "next_block_id_list": [
+          20602,
+          20603
+        ]
+      },
+      {
+        "block_id": 20601,
+        "area": 2,
+        "column": 6,
+        "row": 1,
+        "block_type": 4,
+        "next_block_id_list": [
+          20701
+        ]
+      },
+      {
+        "block_id": 20602,
+        "area": 2,
+        "column": 6,
+        "row": 2,
+        "block_type": 5,
+        "next_block_id_list": [
+          20701
+        ]
+      },
+      {
+        "block_id": 20603,
+        "area": 2,
+        "column": 6,
+        "row": 3,
+        "block_type": 5,
+        "next_block_id_list": [
+          20701
+        ]
+      },
+      {
+        "block_id": 20701,
+        "area": 2,
+        "column": 7,
+        "row": 1,
+        "block_type": 6,
+        "next_block_id_list": [
+          30101
+        ]
+      },
+      {
+        "block_id": 30101,
+        "area": 3,
+        "column": 1,
+        "row": 1,
+        "block_type": 1,
+        "next_block_id_list": [
+          30201,
+          30202,
+          30203
+        ]
+      },
+      {
+        "block_id": 30201,
+        "area": 3,
+        "column": 2,
+        "row": 1,
+        "block_type": 2,
+        "next_block_id_list": [
+          30301,
+          30302
+        ]
+      },
+      {
+        "block_id": 30202,
+        "area": 3,
+        "column": 2,
+        "row": 2,
+        "block_type": 2,
+        "next_block_id_list": [
+          30302,
+          30303
+        ]
+      },
+      {
+        "block_id": 30203,
+        "area": 3,
+        "column": 2,
+        "row": 3,
+        "block_type": 2,
+        "next_block_id_list": [
+          30303
+        ]
+      },
+      {
+        "block_id": 30301,
+        "area": 3,
+        "column": 3,
+        "row": 1,
+        "block_type": 6,
+        "next_block_id_list": [
+          30401,
+          30402
+        ]
+      },
+      {
+        "block_id": 30302,
+        "area": 3,
+        "column": 3,
+        "row": 2,
+        "block_type": 5,
+        "next_block_id_list": [
+          30402,
+          30403
+        ]
+      },
+      {
+        "block_id": 30303,
+        "area": 3,
+        "column": 3,
+        "row": 3,
+        "block_type": 5,
+        "next_block_id_list": [
+          30403
+        ]
+      },
+      {
+        "block_id": 30401,
+        "area": 3,
+        "column": 4,
+        "row": 1,
+        "block_type": 5,
+        "next_block_id_list": [
+          30501
+        ]
+      },
+      {
+        "block_id": 30402,
+        "area": 3,
+        "column": 4,
+        "row": 2,
+        "block_type": 4,
+        "next_block_id_list": [
+          30501,
+          30502
+        ]
+      },
+      {
+        "block_id": 30403,
+        "area": 3,
+        "column": 4,
+        "row": 3,
+        "block_type": 5,
+        "next_block_id_list": [
+          30502,
+          30503
+        ]
+      },
+      {
+        "block_id": 30501,
+        "area": 3,
+        "column": 5,
+        "row": 1,
+        "block_type": 3,
+        "next_block_id_list": [
+          30601
+        ]
+      },
+      {
+        "block_id": 30502,
+        "area": 3,
+        "column": 5,
+        "row": 2,
+        "block_type": 2,
+        "next_block_id_list": [
+          30601
+        ]
+      },
+      {
+        "block_id": 30503,
+        "area": 3,
+        "column": 5,
+        "row": 3,
+        "block_type": 2,
+        "next_block_id_list": [
+          30601
+        ]
+      },
+      {
+        "block_id": 30601,
+        "area": 3,
+        "column": 6,
+        "row": 1,
+        "block_type": 7,
+        "next_block_id_list": [
+          30701
+        ]
+      },
+      {
+        "block_id": 30701,
+        "area": 3,
+        "column": 7,
+        "row": 1,
+        "block_type": 8,
+        "quest_id": 770331801,
+        "next_block_id_list": [
+          40101
+        ]
+      },
+      {
+        "block_id": 40101,
+        "area": 4,
+        "column": 1,
+        "row": 1,
+        "block_type": 1,
+        "next_block_id_list": [
+          40201,
+          40202
+        ]
+      },
+      {
+        "block_id": 40201,
+        "area": 4,
+        "column": 2,
+        "row": 1,
+        "block_type": 6,
+        "next_block_id_list": [
+          40301
+        ]
+      },
+      {
+        "block_id": 40202,
+        "area": 4,
+        "column": 2,
+        "row": 2,
+        "block_type": 4,
+        "next_block_id_list": [
+          40301,
+          40302,
+          40303
+        ]
+      },
+      {
+        "block_id": 40301,
+        "area": 4,
+        "column": 3,
+        "row": 1,
+        "block_type": 2,
+        "next_block_id_list": [
+          40401
+        ]
+      },
+      {
+        "block_id": 40302,
+        "area": 4,
+        "column": 3,
+        "row": 2,
+        "block_type": 2,
+        "next_block_id_list": [
+          40401,
+          40402
+        ]
+      },
+      {
+        "block_id": 40303,
+        "area": 4,
+        "column": 3,
+        "row": 3,
+        "block_type": 3,
+        "next_block_id_list": [
+          40402,
+          40403
+        ]
+      },
+      {
+        "block_id": 40401,
+        "area": 4,
+        "column": 4,
+        "row": 1,
+        "block_type": 5,
+        "next_block_id_list": [
+          40501,
+          40502
+        ]
+      },
+      {
+        "block_id": 40402,
+        "area": 4,
+        "column": 4,
+        "row": 2,
+        "block_type": 5,
+        "next_block_id_list": [
+          40502
+        ]
+      },
+      {
+        "block_id": 40403,
+        "area": 4,
+        "column": 4,
+        "row": 3,
+        "block_type": 5,
+        "next_block_id_list": [
+          40502,
+          40503
+        ]
+      },
+      {
+        "block_id": 40501,
+        "area": 4,
+        "column": 5,
+        "row": 1,
+        "block_type": 2,
+        "next_block_id_list": [
+          40601,
+          40602
+        ]
+      },
+      {
+        "block_id": 40502,
+        "area": 4,
+        "column": 5,
+        "row": 2,
+        "block_type": 3,
+        "next_block_id_list": [
+          40602,
+          40603
+        ]
+      },
+      {
+        "block_id": 40503,
+        "area": 4,
+        "column": 5,
+        "row": 3,
+        "block_type": 2,
+        "next_block_id_list": [
+          40603
+        ]
+      },
+      {
+        "block_id": 40601,
+        "area": 4,
+        "column": 6,
+        "row": 1,
+        "block_type": 2,
+        "next_block_id_list": [
+          40701
+        ]
+      },
+      {
+        "block_id": 40602,
+        "area": 4,
+        "column": 6,
+        "row": 2,
+        "block_type": 2,
+        "next_block_id_list": [
+          40701,
+          40702
+        ]
+      },
+      {
+        "block_id": 40603,
+        "area": 4,
+        "column": 6,
+        "row": 3,
+        "block_type": 2,
+        "next_block_id_list": [
+          40702
+        ]
+      },
+      {
+        "block_id": 40701,
+        "area": 4,
+        "column": 7,
+        "row": 1,
+        "block_type": 6,
+        "next_block_id_list": [
+          40801
+        ]
+      },
+      {
+        "block_id": 40702,
+        "area": 4,
+        "column": 7,
+        "row": 2,
+        "block_type": 4,
+        "next_block_id_list": [
+          40801
+        ]
+      },
+      {
+        "block_id": 40801,
+        "area": 4,
+        "column": 8,
+        "row": 1,
+        "block_type": 7,
+        "next_block_id_list": [
+          50101
+        ]
+      },
+      {
+        "block_id": 50101,
+        "area": 5,
+        "column": 1,
+        "row": 1,
+        "block_type": 1,
+        "next_block_id_list": [
+          50201,
+          50202,
+          50203
+        ]
+      },
+      {
+        "block_id": 50201,
+        "area": 5,
+        "column": 2,
+        "row": 1,
+        "block_type": 2,
+        "next_block_id_list": [
+          50301
+        ]
+      },
+      {
+        "block_id": 50202,
+        "area": 5,
+        "column": 2,
+        "row": 2,
+        "block_type": 2,
+        "next_block_id_list": [
+          50301,
+          50302
+        ]
+      },
+      {
+        "block_id": 50203,
+        "area": 5,
+        "column": 2,
+        "row": 3,
+        "block_type": 2,
+        "next_block_id_list": [
+          50302,
+          50303
+        ]
+      },
+      {
+        "block_id": 50301,
+        "area": 5,
+        "column": 3,
+        "row": 1,
+        "block_type": 5,
+        "next_block_id_list": [
+          50401,
+          50402
+        ]
+      },
+      {
+        "block_id": 50302,
+        "area": 5,
+        "column": 3,
+        "row": 2,
+        "block_type": 6,
+        "next_block_id_list": [
+          50402
+        ]
+      },
+      {
+        "block_id": 50303,
+        "area": 5,
+        "column": 3,
+        "row": 3,
+        "block_type": 5,
+        "next_block_id_list": [
+          50402,
+          50403
+        ]
+      },
+      {
+        "block_id": 50401,
+        "area": 5,
+        "column": 4,
+        "row": 1,
+        "block_type": 2,
+        "next_block_id_list": [
+          50501
+        ]
+      },
+      {
+        "block_id": 50402,
+        "area": 5,
+        "column": 4,
+        "row": 2,
+        "block_type": 3,
+        "next_block_id_list": [
+          50501
+        ]
+      },
+      {
+        "block_id": 50403,
+        "area": 5,
+        "column": 4,
+        "row": 3,
+        "block_type": 2,
+        "next_block_id_list": [
+          50501
+        ]
+      },
+      {
+        "block_id": 50501,
+        "area": 5,
+        "column": 5,
+        "row": 1,
+        "block_type": 6,
+        "next_block_id_list": [
+          50601,
+          50602,
+          50603
+        ]
+      },
+      {
+        "block_id": 50601,
+        "area": 5,
+        "column": 6,
+        "row": 1,
+        "block_type": 3,
+        "next_block_id_list": [
+          50701
+        ]
+      },
+      {
+        "block_id": 50602,
+        "area": 5,
+        "column": 6,
+        "row": 2,
+        "block_type": 2,
+        "next_block_id_list": [
+          50701
+        ]
+      },
+      {
+        "block_id": 50603,
+        "area": 5,
+        "column": 6,
+        "row": 3,
+        "block_type": 2,
+        "next_block_id_list": [
+          50701
+        ]
+      },
+      {
+        "block_id": 50701,
+        "area": 5,
+        "column": 7,
+        "row": 1,
+        "block_type": 7,
+        "next_block_id_list": [
+          50801
+        ]
+      },
+      {
+        "block_id": 50801,
+        "area": 5,
+        "column": 8,
+        "row": 1,
+        "block_type": 8,
+        "quest_id": 770531601,
+        "next_block_id_list": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "source": "Offline shop response fixture",
+  "responses": [
+    {
+      "endpoint": "/labyrinth/shop_buy",
+      "responseData": {
+        "status": {
+          "type": 7,
+          "shop_group_id": 505,
+          "shop_reset_count": 0,
+          "shop_lineup_list": [
+            {
+              "lineup_id": 1,
+              "reward_type": 26,
+              "reward_id": 13005,
+              "reward_count": 1,
+              "is_sold": 1,
+              "price": 1170,
+              "availability": 3
+            },
+            {
+              "lineup_id": 2,
+              "reward_type": 26,
+              "reward_id": 25005,
+              "reward_count": 1,
+              "is_sold": 1,
+              "price": 1820,
+              "availability": 3
+            },
+            {
+              "lineup_id": 3,
+              "reward_type": 26,
+              "reward_id": 15005,
+              "reward_count": 1,
+              "is_sold": 1,
+              "price": 1170,
+              "availability": 3
+            },
+            {
+              "lineup_id": 4,
+              "reward_type": 25,
+              "reward_id": 11002000,
+              "reward_count": 1,
+              "is_sold": 0,
+              "price": 1820,
+              "availability": 1
+            },
+            {
+              "lineup_id": 5,
+              "reward_type": 25,
+              "reward_id": 31002000,
+              "reward_count": 1,
+              "is_sold": 0,
+              "price": 780,
+              "availability": 1
+            },
+            {
+              "lineup_id": 6,
+              "reward_type": 25,
+              "reward_id": 31002000,
+              "reward_count": 1,
+              "is_sold": 0,
+              "price": 780,
+              "availability": 1
+            }
+          ]
+        },
+        "purchase_list": [
+          {
+            "type": 26,
+            "id": 25005,
+            "count": 1,
+            "stock": 1,
+            "received": 1
+          }
+        ],
+        "after_currency_num": 4310
+      }
+    },
+    {
+      "endpoint": "/labyrinth/shop_buy",
+      "responseData": {
+        "status": {
+          "type": 1,
+          "item_id": 31002000
+        },
+        "purchase_list": [
+          {
+            "type": 25,
+            "id": 31002000,
+            "count": 1,
+            "stock": 1,
+            "received": 1
+          }
+        ],
+        "after_currency_num": 3530
+      }
+    },
+    {
+      "endpoint": "/labyrinth/shop_buy",
+      "responseData": {
+        "status": {
+          "type": 1,
+          "item_id": 31002000
+        },
+        "purchase_list": [
+          {
+            "type": 25,
+            "id": 31002000,
+            "count": 1,
+            "stock": 1,
+            "received": 1
+          }
+        ],
+        "after_currency_num": 2750
+      }
+    },
+    {
+      "endpoint": "/labyrinth/shop_reset",
+      "responseData": {
+        "after_currency_num": 2450,
+        "shop_lineup_list": [
+          {
+            "lineup_id": 1,
+            "reward_type": 26,
+            "reward_id": 14005,
+            "reward_count": 1,
+            "is_sold": 0,
+            "availability": 1,
+            "price": 1170
+          },
+          {
+            "lineup_id": 2,
+            "reward_type": 26,
+            "reward_id": 21001,
+            "reward_count": 1,
+            "is_sold": 0,
+            "availability": 1,
+            "price": 1820
+          },
+          {
+            "lineup_id": 3,
+            "reward_type": 26,
+            "reward_id": 11005,
+            "reward_count": 1,
+            "is_sold": 0,
+            "availability": 1,
+            "price": 1170
+          },
+          {
+            "lineup_id": 4,
+            "reward_type": 25,
+            "reward_id": 11008000,
+            "reward_count": 1,
+            "is_sold": 0,
+            "availability": 1,
+            "price": 1820
+          },
+          {
+            "lineup_id": 5,
+            "reward_type": 25,
+            "reward_id": 31001000,
+            "reward_count": 1,
+            "is_sold": 0,
+            "availability": 1,
+            "price": 780
+          },
+          {
+            "lineup_id": 6,
+            "reward_type": 25,
+            "reward_id": 31006000,
+            "reward_count": 1,
+            "is_sold": 0,
+            "availability": 1,
+            "price": 780
+          }
+        ],
+        "shop_reset_count": 1
+      }
+    }
+  ]
+}

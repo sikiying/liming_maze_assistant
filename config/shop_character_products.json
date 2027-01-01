@@ -1,0 +1,469 @@
+{
+  "shop_character_products": [
+    {
+      "id": 13000013,
+      "name": "【トワイライトキャラバン】のセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_13000013.png",
+      "price": 99999999,
+      "star": 0,
+      "db_name": "【トワイライトキャラバン】のセレクトサイン",
+      "db_price": 99999999,
+      "summon_type": 1,
+      "summon_num": 3
+    },
+    {
+      "id": 20000000,
+      "name": "待填写",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_20000000.png",
+      "price": 0,
+      "star": 0
+    },
+    {
+      "id": 31000000,
+      "name": "全対象のランダムサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_31000000.png",
+      "price": 99999999,
+      "star": 0,
+      "db_name": "全対象のランダムサイン",
+      "db_price": 99999999,
+      "summon_type": 3,
+      "summon_num": 1
+    },
+    {
+      "id": 31001000,
+      "name": "アタッカーロールのランダムサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_31001000.png",
+      "price": 1200,
+      "star": 1,
+      "db_name": "アタッカーロールのランダムサイン",
+      "db_price": 1200,
+      "summon_type": 3,
+      "summon_num": 1
+    },
+    {
+      "id": 31002000,
+      "name": "ブレイカーロールのランダムサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_31002000.png",
+      "price": 1200,
+      "star": 1,
+      "db_name": "ブレイカーロールのランダムサイン",
+      "db_price": 1200,
+      "summon_type": 3,
+      "summon_num": 1
+    },
+    {
+      "id": 31003000,
+      "name": "バッファーロールのランダムサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_31003000.png",
+      "price": 1200,
+      "star": 1,
+      "db_name": "バッファーロールのランダムサイン",
+      "db_price": 1200,
+      "summon_type": 3,
+      "summon_num": 1
+    },
+    {
+      "id": 31004000,
+      "name": "デバッファーロールのランダムサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_31004000.png",
+      "price": 1200,
+      "star": 1,
+      "db_name": "デバッファーロールのランダムサイン",
+      "db_price": 1200,
+      "summon_type": 3,
+      "summon_num": 1
+    },
+    {
+      "id": 31005000,
+      "name": "ブースターロールのランダムサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_31005000.png",
+      "price": 1200,
+      "star": 1,
+      "db_name": "ブースターロールのランダムサイン",
+      "db_price": 1200,
+      "summon_type": 3,
+      "summon_num": 1
+    },
+    {
+      "id": 31006000,
+      "name": "ヒーラーロールのランダムサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_31006000.png",
+      "price": 1200,
+      "star": 1,
+      "db_name": "ヒーラーロールのランダムサイン",
+      "db_price": 1200,
+      "summon_type": 3,
+      "summon_num": 1
+    },
+    {
+      "id": 31007000,
+      "name": "タンクロールのランダムサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_31007000.png",
+      "price": 1200,
+      "star": 1,
+      "db_name": "タンクロールのランダムサイン",
+      "db_price": 1200,
+      "summon_type": 3,
+      "summon_num": 1
+    },
+    {
+      "id": 31008000,
+      "name": "ジャマーロールのランダムサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_31008000.png",
+      "price": 1200,
+      "star": 1,
+      "db_name": "ジャマーロールのランダムサイン",
+      "db_price": 1200,
+      "summon_type": 3,
+      "summon_num": 1
+    },
+    {
+      "id": 31100000,
+      "name": "火属性のランダムサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_31100000.png",
+      "price": 1200,
+      "star": 1,
+      "db_name": "火属性のランダムサイン",
+      "db_price": 1200,
+      "summon_type": 3,
+      "summon_num": 1
+    },
+    {
+      "id": 31200000,
+      "name": "水属性のランダムサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_31200000.png",
+      "price": 1200,
+      "star": 1,
+      "db_name": "水属性のランダムサイン",
+      "db_price": 1200,
+      "summon_type": 3,
+      "summon_num": 1
+    },
+    {
+      "id": 31300000,
+      "name": "風属性のランダムサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_31300000.png",
+      "price": 1200,
+      "star": 1,
+      "db_name": "風属性のランダムサイン",
+      "db_price": 1200,
+      "summon_type": 3,
+      "summon_num": 1
+    },
+    {
+      "id": 31400000,
+      "name": "光属性のランダムサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_31400000.png",
+      "price": 1200,
+      "star": 1,
+      "db_name": "光属性のランダムサイン",
+      "db_price": 1200,
+      "summon_type": 3,
+      "summon_num": 1
+    },
+    {
+      "id": 31500000,
+      "name": "闇属性のランダムサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_31500000.png",
+      "price": 1200,
+      "star": 1,
+      "db_name": "闇属性のランダムサイン",
+      "db_price": 1200,
+      "summon_type": 3,
+      "summon_num": 1
+    },
+    {
+      "id": 11000000,
+      "name": "全対象のセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_11000000.png",
+      "price": 99999999,
+      "star": 0,
+      "db_name": "全対象のセレクトサイン",
+      "db_price": 99999999,
+      "summon_type": 1,
+      "summon_num": 1
+    },
+    {
+      "id": 11001000,
+      "name": "アタッカーロールのセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_11001000.png",
+      "price": 2800,
+      "star": 3,
+      "db_name": "アタッカーロールのセレクトサイン",
+      "db_price": 2800,
+      "summon_type": 1,
+      "summon_num": 1
+    },
+    {
+      "id": 11002000,
+      "name": "ブレイカーロールのセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_11002000.png",
+      "price": 2800,
+      "star": 3,
+      "db_name": "ブレイカーロールのセレクトサイン",
+      "db_price": 2800,
+      "summon_type": 1,
+      "summon_num": 1
+    },
+    {
+      "id": 11003000,
+      "name": "バッファーロールのセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_11003000.png",
+      "price": 2800,
+      "star": 3,
+      "db_name": "バッファーロールのセレクトサイン",
+      "db_price": 2800,
+      "summon_type": 1,
+      "summon_num": 1
+    },
+    {
+      "id": 11004000,
+      "name": "デバッファーロールのセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_11004000.png",
+      "price": 2800,
+      "star": 3,
+      "db_name": "デバッファーロールのセレクトサイン",
+      "db_price": 2800,
+      "summon_type": 1,
+      "summon_num": 1
+    },
+    {
+      "id": 11005000,
+      "name": "ブースターロールのセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_11005000.png",
+      "price": 2800,
+      "star": 3,
+      "db_name": "ブースターロールのセレクトサイン",
+      "db_price": 2800,
+      "summon_type": 1,
+      "summon_num": 1
+    },
+    {
+      "id": 11006000,
+      "name": "ヒーラーロールのセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_11006000.png",
+      "price": 2800,
+      "star": 3,
+      "db_name": "ヒーラーロールのセレクトサイン",
+      "db_price": 2800,
+      "summon_type": 1,
+      "summon_num": 1
+    },
+    {
+      "id": 11007000,
+      "name": "タンクロールのセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_11007000.png",
+      "price": 2800,
+      "star": 3,
+      "db_name": "タンクロールのセレクトサイン",
+      "db_price": 2800,
+      "summon_type": 1,
+      "summon_num": 1
+    },
+    {
+      "id": 11008000,
+      "name": "ジャマーロールのセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_11008000.png",
+      "price": 2800,
+      "star": 3,
+      "db_name": "ジャマーロールのセレクトサイン",
+      "db_price": 2800,
+      "summon_type": 1,
+      "summon_num": 1
+    },
+    {
+      "id": 11100000,
+      "name": "待填写",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_11100000.png",
+      "price": 0,
+      "star": 0
+    },
+    {
+      "id": 11200000,
+      "name": "待填写",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_11200000.png",
+      "price": 0,
+      "star": 0
+    },
+    {
+      "id": 11300000,
+      "name": "待填写",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_11300000.png",
+      "price": 0,
+      "star": 0
+    },
+    {
+      "id": 11400000,
+      "name": "待填写",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_11400000.png",
+      "price": 0,
+      "star": 0
+    },
+    {
+      "id": 11500000,
+      "name": "待填写",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_11500000.png",
+      "price": 0,
+      "star": 0
+    },
+    {
+      "id": 13000001,
+      "name": "【美食殿】のセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_13000001.png",
+      "price": 99999999,
+      "star": 0,
+      "db_name": "【美食殿】のセレクトサイン",
+      "db_price": 99999999,
+      "summon_type": 1,
+      "summon_num": 3
+    },
+    {
+      "id": 13000002,
+      "name": "【トゥインクルウィッシュ】のセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_13000002.png",
+      "price": 99999999,
+      "star": 0,
+      "db_name": "【トゥインクルウィッシュ】のセレクトサイン",
+      "db_price": 99999999,
+      "summon_type": 1,
+      "summon_num": 3
+    },
+    {
+      "id": 13000003,
+      "name": "【ラビリンス】のセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_13000003.png",
+      "price": 99999999,
+      "star": 0,
+      "db_name": "【ラビリンス】のセレクトサイン",
+      "db_price": 99999999,
+      "summon_type": 1,
+      "summon_num": 3
+    },
+    {
+      "id": 13000004,
+      "name": "【カルミナ】のセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_13000004.png",
+      "price": 99999999,
+      "star": 0,
+      "db_name": "【カルミナ】のセレクトサイン",
+      "db_price": 99999999,
+      "summon_type": 1,
+      "summon_num": 3
+    },
+    {
+      "id": 13000007,
+      "name": "【悪魔偽王国軍（ディアボロス）】のセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_13000007.png",
+      "price": 99999999,
+      "star": 0,
+      "db_name": "【悪魔偽王国軍（ディアボロス）】のセレクトサイン",
+      "db_price": 99999999,
+      "summon_type": 1,
+      "summon_num": 3
+    },
+    {
+      "id": 13000008,
+      "name": "【王宮騎士団（NIGHTMARE）】のセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_13000008.png",
+      "price": 99999999,
+      "star": 0,
+      "db_name": "【王宮騎士団（NIGHTMARE）】のセレクトサイン",
+      "db_price": 99999999,
+      "summon_type": 1,
+      "summon_num": 3
+    },
+    {
+      "id": 13000009,
+      "name": "【サレンディア救護院】のセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_13000009.png",
+      "price": 99999999,
+      "star": 0,
+      "db_name": "【サレンディア救護院】のセレクトサイン",
+      "db_price": 99999999,
+      "summon_type": 1,
+      "summon_num": 3
+    },
+    {
+      "id": 13000011,
+      "name": "【牧場（エリザベスパーク）】のセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_13000011.png",
+      "price": 99999999,
+      "star": 0,
+      "db_name": "【牧場（エリザベスパーク）】のセレクトサイン",
+      "db_price": 99999999,
+      "summon_type": 1,
+      "summon_num": 3
+    },
+    {
+      "id": 13000012,
+      "name": "【メルクリウス財団】のセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_13000012.png",
+      "price": 99999999,
+      "star": 0,
+      "db_name": "【メルクリウス財団】のセレクトサイン",
+      "db_price": 99999999,
+      "summon_type": 1,
+      "summon_num": 3
+    },
+    {
+      "id": 11000999,
+      "name": "プリンセスフェスのセレクトサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_11000999.png",
+      "price": 3600,
+      "star": 4,
+      "db_name": "プリンセスフェスのセレクトサイン",
+      "db_price": 3600,
+      "summon_type": 1,
+      "summon_num": 1,
+      "icon_optional": true
+    },
+    {
+      "id": 21000000,
+      "name": "バトル報酬ランダムサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_21000000.png",
+      "price": 99999999,
+      "star": 0,
+      "db_name": "バトル報酬ランダムサイン",
+      "db_price": 99999999,
+      "summon_type": 2,
+      "summon_num": 1,
+      "icon_optional": true
+    },
+    {
+      "id": 31000999,
+      "name": "プリンセスフェスのランダムサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_31000999.png",
+      "price": 1800,
+      "star": 2,
+      "db_name": "プリンセスフェスのランダムサイン",
+      "db_price": 1800,
+      "summon_type": 3,
+      "summon_num": 1,
+      "icon_optional": true
+    },
+    {
+      "id": 31040005,
+      "name": "ラビリスタサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_31040005.png",
+      "price": 99999999,
+      "star": 0,
+      "db_name": "ラビリスタサイン",
+      "db_price": 99999999,
+      "summon_type": 3,
+      "summon_num": 1,
+      "icon_optional": true
+    },
+    {
+      "id": 31040006,
+      "name": "ジュンサイン",
+      "icon": "reward_icons/icon_labyrinth_icon_summon_unit_31040006.png",
+      "price": 99999999,
+      "star": 0,
+      "db_name": "ジュンサイン",
+      "db_price": 99999999,
+      "summon_type": 3,
+      "summon_num": 1,
+      "icon_optional": true
+    }
+  ]
+}
